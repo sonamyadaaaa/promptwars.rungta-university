@@ -1,0 +1,38 @@
+{
+  "last_verified_at": "2026-12-09",
+  "note": "FR-082, Doc 01 S16: Verified national helpline numbers for one-tap tel: links.",
+  "helplines": [
+    {
+      "id": "cyber_fraud",
+      "number": "1930",
+      "tel": "tel:1930",
+      "titleKey": "help_line_1930_title",
+      "descKey": "help_line_1930_desc",
+      "category": "fraud",
+      "source_url": "https://cybercrime.gov.in/"
+    },
+    {
+      "id": "emergency",
+      "number": "112",
+      "tel": "tel:112",
+      "titleKey": "help_line_112_title",
+      "descKey": "help_line_112_desc",
+      "category": "emergency",
+      "source_url": "https://112.gov.in/"
+    },
+    {
+      "id": "ayushman",
+      "number": "14555",
+      "tel": "tel:14555",
+      "titleKey": "help_line_14555_title",
+      "descKey": "help_line_14555_desc",
+      "category": "health",
+      "source_url": "https://pmjay.gov.in/"
+    }
+  ],
+  "csc_locator": {
+    "url": "https://locator.csccloud.in/",
+    "source_url": "https://locator.csccloud.in/",
+    "last_verified_at": "2026-12-09"
+  }
+}

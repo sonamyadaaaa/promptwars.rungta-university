@@ -1,0 +1,70 @@
+{
+  "last_verified_at": "2026-12-09",
+  "allow_list_domains": [
+    "gov.in",
+    "nic.in",
+    "india.gov.in",
+    "nsap.nic.in",
+    "nfsa.gov.in",
+    "pmjay.gov.in",
+    "cgstate.gov.in",
+    "cybercrime.gov.in",
+    "sbi.co.in",
+    "onlinesbi.sbi",
+    "locator.csccloud.in"
+  ],
+  "links": [
+    {
+      "task": "pension",
+      "titleKey": "s13_task_pension",
+      "url": "https://nsap.nic.in/",
+      "domain": "nsap.nic.in",
+      "last_checked_at": "2026-12-09",
+      "steps": [
+        "s13_pension_step_1",
+        "s13_pension_step_2",
+        "s13_pension_step_3",
+        "s13_pension_step_4"
+      ]
+    },
+    {
+      "task": "ration",
+      "titleKey": "s13_task_ration",
+      "url": "https://nfsa.gov.in/",
+      "domain": "nfsa.gov.in",
+      "last_checked_at": "2026-12-09",
+      "steps": [
+        "s13_ration_step_1",
+        "s13_ration_step_2",
+        "s13_ration_step_3",
+        "s13_ration_step_4"
+      ]
+    },
+    {
+      "task": "health_card",
+      "titleKey": "s13_task_health",
+      "url": "https://pmjay.gov.in/",
+      "domain": "pmjay.gov.in",
+      "last_checked_at": "2026-12-09",
+      "steps": [
+        "s13_health_step_1",
+        "s13_health_step_2",
+        "s13_health_step_3",
+        "s13_health_step_4"
+      ]
+    },
+    {
+      "task": "bank_account",
+      "titleKey": "s13_task_bank",
+      "url": "https://financialservices.gov.in/",
+      "domain": "financialservices.gov.in",
+      "last_checked_at": "2026-12-09",
+      "steps": [
+        "s13_bank_step_1",
+        "s13_bank_step_2",
+        "s13_bank_step_3",
+        "s13_bank_step_4"
+      ]
+    }
+  ]
+}

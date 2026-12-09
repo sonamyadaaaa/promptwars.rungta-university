@@ -1,0 +1,157 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Doc 01 Section 3: Design System CSS Variables & Accessibility Rules (R-ACC-01..05) */
+:root {
+  /* Typography font variables (Doc 01 §3.2: Noto Sans Devanagari + Inter + system fallback) */
+  --font-devanagari: "Noto Sans Devanagari";
+  --font-inter: "Inter";
+
+  /* Colour tokens (Doc 01 §3.1) */
+  --color-primary: #145da0;
+  --color-primary-dark: #0d3f70;
+  --color-primary-light: #e9f4ff;
+  --color-success: #126e4a;
+  --color-success-bg: #e4f5ec;
+  --color-warning: #8a5100;
+  --color-warning-bg: #fff4d6;
+  --color-danger: #b3261e;
+  --color-danger-bg: #fde8e6;
+  --color-text: #1a1a1a;
+  --color-text-muted: #4a4f55;
+  --color-bg: #f3f5f7;
+  --color-surface: #ffffff;
+  --color-border: #c9d1d9;
+  --color-focus: #ffb000;
+
+  /* Typography tokens (Doc 01 §3.2) - rem-based for 200% scaling */
+  --text-display: 2rem;
+  --leading-display: 2.5rem;
+  --text-h1: 1.75rem;
+  --leading-h1: 2.25rem;
+  --text-h2: 1.5rem;
+  --leading-h2: 2rem;
+  --text-body: 1.25rem;
+  --leading-body: 1.875rem;
+  --text-body-lg: 1.375rem;
+  --leading-body-lg: 2rem;
+  --text-btn: 1.375rem;
+  --leading-btn: 1.75rem;
+  --text-caption: 1rem;
+  --leading-caption: 1.5rem;
+
+  /* Spacing, radius, elevation tokens (Doc 01 §3.3 & §3.4) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --radius-card: 12px;
+  --radius-button: 16px;
+  --radius-pill: 999px;
+  --shadow-card: 0 2px 6px rgba(0, 0, 0, 0.08);
+  --shadow-modal: 0 8px 24px rgba(0, 0, 0, 0.2);
+
+  /* Touch & button minimums (R-ACC-01) */
+  --height-primary-btn: 4.5rem; /* 72px at 100% scale */
+  --height-touch-min: 3.5rem;   /* 56px at 100% scale */
+}
+
+html {
+  font-size: 100%;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-devanagari), var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Visible 4px amber focus ring for keyboard and accessibility (Doc 01 §3.1, §10) */
+:focus-visible {
+  outline: 4px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+/* Interactive elements: tactile press feedback (Doc 01 §3.6) */
+.sahayak-pressable {
+  transition: transform 80ms ease, background-color 150ms ease;
+}
+
+.sahayak-pressable:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* Soft mic listening pulse */
+@keyframes sahayakPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(20, 93, 160, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 14px rgba(20, 93, 160, 0);
+  }
+}
+
+.sahayak-mic-pulse {
+  animation: sahayakPulse 1.6s ease-in-out infinite;
+}
+
+/* Respect prefers-reduced-motion (Doc 01 §3.6, NFR-ACC-06) */
+@media (prefers-reduced-motion: reduce) {
+  .sahayak-pressable {
+    transition: none;
+  }
+  .sahayak-pressable:active:not(:disabled) {
+    transform: none;
+  }
+  .sahayak-mic-pulse {
+    animation: none;
+    box-shadow: 0 0 0 6px var(--color-primary-light);
+  }
+}
+
+/* Safe word wrapping at 360px + 200% text zoom */
+.safe-wrap {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Doc 01 S14: Ready-to-Go A4 Print Styles (black on white, 14pt body) */
+@page {
+  size: A4;
+  margin: 14mm;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 14pt !important;
+    line-height: 1.45 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-sheet {
+    background: #ffffff !important;
+    color: #000000 !important;
+    border: 1px solid #000000 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0.0",
+  "note": "TEMPLATE ONLY: Contains 3 clearly fake sample records marked sample=true. Do NOT treat as real scheme facts. Replace with verified records from official sources before production.",
+  "schemes": [
+    {
+      "id": "sample-scheme-1",
+      "sample": true,
+      "name_en": "[SAMPLE ONLY] Fake Senior Benefit Example",
+      "name_hi": "[नमूना केवल] नकली वरिष्ठ सहायता उदाहरण",
+      "name_cg": "[नमूना केवल] नकली वरिष्ठ सहायता उदाहरण",
+      "description_en": "Fake sample template record 1 for testing gte, eq, and in operators.",
+      "description_hi": "नियम इंजन जांच के लिए नकली नमूना रिकॉर्ड 1।",
+      "description_cg": null,
+      "benefit_text": "[SAMPLE ONLY] Fake ₹100 placeholder benefit",
+      "benefit_amount_estimate": 100,
+      "category": "sample_category_a",
+      "state": "SampleState",
+      "apply_link": "https://example.invalid/sample-apply-1",
+      "source_name": "SAMPLE TEMPLATE SOURCE 1",
+      "source_url": "https://example.invalid/sample-source-1",
+      "last_verified_at": "2026-01-01",
+      "reviewer": "SAMPLE-TODO",
+      "active": true,
+      "rules": [
+        {
+          "field": "age",
+          "operator": "gte",
+          "value": 60,
+          "required": true,
+          "note": "Sample gte rule on age"
+        },
+        {
+          "field": "state",
+          "operator": "eq",
+          "value": "SampleState",
+          "required": true,
+          "note": "Sample eq rule on state"
+        },
+        {
+          "field": "income_band",
+          "operator": "in",
+          "value": ["sample_band_low", "sample_band_mid"],
+          "required": true,
+          "note": "Sample in rule on income_band"
+        }
+      ],
+      "documents": [
+        {
+          "document_name_en": "[SAMPLE] Sample ID Document",
+          "document_name_hi": "[नमूना] सैंपल पहचान पत्र",
+          "mandatory": true
+        }
+      ]
+    },
+    {
+      "id": "sample-scheme-2",
+      "sample": true,
+      "name_en": "[SAMPLE ONLY] Fake Support Range Example",
+      "name_hi": "[नमूना केवल] नकली सहायता सीमा उदाहरण",
+      "name_cg": "[नमूना केवल] नकली सहायता सीमा उदाहरण",
+      "description_en": "Fake sample template record 2 for testing between, eq, and in operators.",
+      "description_hi": "नियम इंजन जांच के लिए नकली नमूना रिकॉर्ड 2।",
+      "description_cg": null,
+      "benefit_text": "[SAMPLE ONLY] Fake ₹200 placeholder benefit",
+      "benefit_amount_estimate": 200,
+      "category": "sample_category_b",
+      "state": "SampleState",
+      "apply_link": "https://example.invalid/sample-apply-2",
+      "source_name": "SAMPLE TEMPLATE SOURCE 2",
+      "source_url": "https://example.invalid/sample-source-2",
+      "last_verified_at": "2026-01-01",
+      "reviewer": "SAMPLE-TODO",
+      "active": true,
+      "rules": [
+        {
+          "field": "age",
+          "operator": "between",
+          "value": [18, 59],
+          "required": true,
+          "note": "Sample between rule on age"
+        },
+        {
+          "field": "gender",
+          "operator": "in",
+          "value": ["female", "other"],
+          "required": true,
+          "note": "Sample in rule on gender"
+        },
+        {
+          "field": "marital_status",
+          "operator": "eq",
+          "value": "widow",
+          "required": true,
+          "note": "Sample eq rule on marital_status"
+        }
+      ],
+      "documents": [
+        {
+          "document_name_en": "[SAMPLE] Sample Status Document",
+          "document_name_hi": "[नमूना] सैंपल प्रमाण पत्र",
+          "mandatory": true
+        }
+      ]
+    },
+    {
+      "id": "sample-scheme-3",
+      "sample": true,
+      "name_en": "[SAMPLE ONLY] Fake Youth & Worker Example",
+      "name_hi": "[नमूना केवल] नकली युवा व कार्य उदाहरण",
+      "name_cg": "[नमूना केवल] नकली युवा व कार्य उदाहरण",
+      "description_en": "Fake sample template record 3 for testing lte, eq, and in operators.",
+      "description_hi": "नियम इंजन जांच के लिए नकली नमूना रिकॉर्ड 3।",
+      "description_cg": null,
+      "benefit_text": "[SAMPLE ONLY] Fake ₹300 placeholder benefit",
+      "benefit_amount_estimate": 300,
+      "category": "sample_category_c",
+      "state": "SampleState",
+      "apply_link": "https://example.invalid/sample-apply-3",
+      "source_name": "SAMPLE TEMPLATE SOURCE 3",
+      "source_url": "https://example.invalid/sample-source-3",
+      "last_verified_at": "2026-01-01",
+      "reviewer": "SAMPLE-TODO",
+      "active": true,
+      "rules": [
+        {
+          "field": "age",
+          "operator": "lte",
+          "value": 45,
+          "required": true,
+          "note": "Sample lte rule on age"
+        },
+        {
+          "field": "occupation",
+          "operator": "eq",
+          "value": "farmer",
+          "required": true,
+          "note": "Sample eq rule on occupation"
+        },
+        {
+          "field": "category",
+          "operator": "in",
+          "value": ["SC", "ST", "OBC"],
+          "required": true,
+          "note": "Sample in rule on category"
+        }
+      ],
+      "documents": [
+        {
+          "document_name_en": "[SAMPLE] Sample Occupation Document",
+          "document_name_hi": "[नमूना] सैंपल व्यवसाय प्रमाण पत्र",
+          "mandatory": true
+        }
+      ]
+    }
+  ]
+}

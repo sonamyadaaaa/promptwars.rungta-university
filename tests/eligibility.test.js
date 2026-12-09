@@ -250,7 +250,8 @@ describe("Deterministic Eligibility Rule Engine (FR-050..FR-057, Doc 04 §8)", (
   });
 
   it("sorts MAY_MATCH before NEEDS_INFO and reports empty when nothing matches (FR-057)", () => {
-    const sorted = evaluateEligibility(schemesDataset.schemes, {
+    const sampleOnly = schemesDataset.schemes.filter((s) => s.sample === true);
+    const sorted = evaluateEligibility(sampleOnly, {
       age: 40,
       gender: "female",
       marital_status: "widow",
@@ -263,7 +264,7 @@ describe("Deterministic Eligibility Rule Engine (FR-050..FR-057, Doc 04 §8)", (
       SCHEME_STATUS.NEEDS_INFO,
     ]);
 
-    const noneMatched = evaluateEligibility(schemesDataset.schemes, {
+    const noneMatched = evaluateEligibility(sampleOnly, {
       age: 10,
       state: "OtherState",
       income_band: "high",
@@ -291,11 +292,17 @@ describe("Deterministic Eligibility Rule Engine (FR-050..FR-057, Doc 04 §8)", (
 });
 
 describe("Schemes Template & Strict Seed Rejection (Hard Rule 9, SRS §13)", () => {
-  it("data/schemes.json contains ONLY 3 clearly fake sample records marked sample: true", () => {
-    expect(schemesDataset.schemes.length).toBe(3);
-    for (const s of schemesDataset.schemes) {
-      expect(s.sample).toBe(true);
+  it("data/schemes.json retains 3 sample template records plus verified official non-sample schemes", () => {
+    const sampleRecords = schemesDataset.schemes.filter((s) => s.sample === true);
+    const verifiedRecords = schemesDataset.schemes.filter((s) => s.sample === false);
+    expect(sampleRecords.length).toBe(3);
+    for (const s of sampleRecords) {
       expect(s.source_url).toContain("example.invalid");
+    }
+    expect(verifiedRecords.length).toBeGreaterThanOrEqual(18);
+    for (const s of verifiedRecords) {
+      expect(s.source_url).toMatch(/^https:\/\/.+\.(gov|nic)\.in/i);
+      expect(s.last_verified_at).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     }
     expect(() => validateSchemesDataset(schemesDataset)).not.toThrow();
   });

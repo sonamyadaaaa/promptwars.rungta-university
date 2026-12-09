@@ -45,7 +45,7 @@ export default function AppShell({
       >
         {t("a11y_skip_to_content")}
       </a>
-      <div className={showBottomNav ? "md:pl-52" : ""}>
+      <div className={showBottomNav ? "md:pl-56" : ""}>
         <TopBar
           title={title}
           showBack={showBack}

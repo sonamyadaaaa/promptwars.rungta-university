@@ -1,0 +1,1746 @@
+{
+  "app_name": {
+    "text": "ಸಹಾಯಕ",
+    "status": "TODO-REVIEW"
+  },
+  "app_tagline": {
+    "text": "ಸಾರ್ವಜನಿಕ ಸೇವೆಗಳಿಗೆ ಸರಳ ಸಹಾಯ",
+    "status": "TODO-REVIEW"
+  },
+  "nav_back": {
+    "text": "ಹಿಂದಕ್ಕೆ",
+    "status": "TODO-REVIEW"
+  },
+  "nav_home": {
+    "text": "ಮುಖಪುಟ",
+    "status": "TODO-REVIEW"
+  },
+  "nav_ask": {
+    "text": "ಕೇಳಿ",
+    "status": "TODO-REVIEW"
+  },
+  "nav_schemes": {
+    "text": "ಯೋಜನೆಗಳು",
+    "status": "TODO-REVIEW"
+  },
+  "nav_help": {
+    "text": "ಸಹಾಯ",
+    "status": "TODO-REVIEW"
+  },
+  "nav_help_shortcut": {
+    "text": "ಸಹಾಯ ಬೇಕೆ?",
+    "status": "TODO-REVIEW"
+  },
+  "nav_main_aria": {
+    "text": "ಮುಖ್ಯ ಪುಟಗಳ ಪಟ್ಟಿ",
+    "status": "TODO-REVIEW"
+  },
+  "lang_label": {
+    "text": "ಭಾಷೆ",
+    "status": "TODO-REVIEW"
+  },
+  "lang_switch_title": {
+    "text": "ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆ ಮಾಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "lang_switch_subtitle": {
+    "text": "ನೀವು ಇದನ್ನು ಯಾವಾಗ ಬೇಕಾದರೂ ಬದಲಾಯಿಸಬಹುದು.",
+    "status": "TODO-REVIEW"
+  },
+  "lang_name_hi": {
+    "text": "हिंदी",
+    "status": "TODO-REVIEW"
+  },
+  "lang_name_cg": {
+    "text": "छत्तीसगढ़ी",
+    "status": "TODO-REVIEW"
+  },
+  "lang_name_en": {
+    "text": "English",
+    "status": "TODO-REVIEW"
+  },
+  "lang_beta_badge": {
+    "text": "ಪರೀಕ್ಷಾರ್ಥ",
+    "status": "TODO-REVIEW"
+  },
+  "lang_cg_note": {
+    "text": "ಉತ್ತರಗಳು ಬರೆಯಲ್ಪಟ್ಟಿರುತ್ತವೆ. ಹಿಂದಿಯಲ್ಲಿ ಮಾತನಾಡಬಹುದು.",
+    "status": "TODO-REVIEW"
+  },
+  "lang_sample_played": {
+    "text": "ಶಬ್ದ ಕೇಳಿಸುವ ಸೂಚನೆ (ಪರೀಕ್ಷಾ ಕ್ರಮ)",
+    "status": "TODO-REVIEW"
+  },
+  "btn_close": {
+    "text": "ಮುಚ್ಚಿ",
+    "status": "TODO-REVIEW"
+  },
+  "btn_retry": {
+    "text": "ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "btn_cancel": {
+    "text": "ರದ್ದುಮಾಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "btn_listen": {
+    "text": "ಕೇಳಿಸಿಕೊಳ್ಳಿ",
+    "status": "TODO-REVIEW"
+  },
+  "btn_listening_visual": {
+    "text": "ಶಬ್ದ ಕೇಳಿಸುವ ಸೂಚನೆ",
+    "status": "TODO-REVIEW"
+  },
+  "btn_continue": {
+    "text": "ಮುಂದುವರಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "status_safe": {
+    "text": "ಸುರಕ್ಷಿತ",
+    "status": "TODO-REVIEW"
+  },
+  "status_warning": {
+    "text": "ಎಚ್ಚರಿಕೆ",
+    "status": "TODO-REVIEW"
+  },
+  "status_danger": {
+    "text": "ಅಪಾಯ",
+    "status": "TODO-REVIEW"
+  },
+  "status_info": {
+    "text": "ಮಾಹಿತಿ",
+    "status": "TODO-REVIEW"
+  },
+  "state_loading": {
+    "text": "ದಯವಿಟ್ಟು ನಿರೀಕ್ಷಿಸಿ…",
+    "status": "TODO-REVIEW"
+  },
+  "state_loading_slow": {
+    "text": "ಸ್ವಲ್ಪ ತಡವಾಗುತ್ತಿದೆ…",
+    "status": "TODO-REVIEW"
+  },
+  "state_empty_title": {
+    "text": "ಇಲ್ಲಿಯವರೆಗೆ ಏನೂ ಇಲ್ಲ",
+    "status": "TODO-REVIEW"
+  },
+  "state_empty_body": {
+    "text": "ಪ್ರಾರಂಭಿಸಲು ಕೆಳಗಿನ ಯಾವುದಾದರೂ ಆಯ್ಕೆಮಾಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "state_error_title": {
+    "text": "ಏನೋ ತೊಂದರೆಯಾಗಿದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "state_error_body": {
+    "text": "ಚಿಂತಿಸಬೇಡಿ. ದಯವಿಟ್ಟು ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಸಹಾಯ ತೆರೆಯಿರಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "state_low_confidence_title": {
+    "text": "ನನಗೆ ಖಚಿತವಿಲ್ಲ",
+    "status": "TODO-REVIEW"
+  },
+  "state_low_confidence_body": {
+    "text": "ದಯವಿಟ್ಟು ಹತ್ತಿರದ CSC ಕೇಂದ್ರದಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ ಅಥವಾ ಸಹಾಯವಾಣಿಗೆ ಕರೆ ಮಾಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "state_preview_controls_label": {
+    "text": "ಪರದೆಯ ಸ್ಥಿತಿಯನ್ನು ನೋಡಿ (ಪರೀಕ್ಷೆ)",
+    "status": "TODO-REVIEW"
+  },
+  "state_mode_normal": {
+    "text": "ಸಾಮಾನ್ಯ",
+    "status": "TODO-REVIEW"
+  },
+  "state_mode_loading": {
+    "text": "ಲೋಡ್ ಆಗುತ್ತಿದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "state_mode_empty": {
+    "text": "ಖಾಲಿ",
+    "status": "TODO-REVIEW"
+  },
+  "state_mode_error": {
+    "text": "ದೋಷ",
+    "status": "TODO-REVIEW"
+  },
+  "state_mode_low_confidence": {
+    "text": "ಖಚಿತತೆ ಕಡಿಮೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s01_title": {
+    "text": "ಸ್ವಾಗತ",
+    "status": "TODO-REVIEW"
+  },
+  "s01_greeting": {
+    "text": "ನಮಸ್ತೆ! ನಿಮಗೆ ಸಹಾಯ ಮಾಡಲು ನಾನು ಇಲ್ಲಿದ್ದೇನೆ.",
+    "status": "TODO-REVIEW"
+  },
+  "s01_subtitle": {
+    "text": "ಪ್ರಾರಂಭಿಸಲು ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆ ಮಾಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s01_audio_unlock_hint": {
+    "text": "ಶಬ್ದ ಕೇಳಲು ಯಾವುದೇ ಗುಂಡಿಯನ್ನು ಒತ್ತಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s01_tap_to_listen": {
+    "text": "ಕೇಳಲು ಸ್ಪರ್ಶಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s01_illustration_label": {
+    "text": "ಮೊಬೈಲ್‌ನಲ್ಲಿ ಸಹಾಯ ಮಾಡುತ್ತಿರುವ ಸಹಾಯಕ",
+    "status": "TODO-REVIEW"
+  },
+  "s02_title": {
+    "text": "ನಿಮ್ಮ ಗೌಪ್ಯತೆಯ ಭರವಸೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s02_subtitle": {
+    "text": "ಪ್ರಾರಂಭಿಸುವ ಮೊದಲು ಮೂರು ಭರವಸೆಗಳು:",
+    "status": "TODO-REVIEW"
+  },
+  "s02_promise_1_title": {
+    "text": "ನಾವು ಆಧಾರ್ ಸಂಖ್ಯೆಗಳನ್ನು ಉಳಿಸುವುದಿಲ್ಲ",
+    "status": "TODO-REVIEW"
+  },
+  "s02_promise_1_desc": {
+    "text": "ನಿಮ್ಮ ಆಧಾರ್, OTP, ಅಥವಾ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಎಲ್ಲಿಯೂ ಉಳಿಸಲಾಗುವುದಿಲ್ಲ.",
+    "status": "TODO-REVIEW"
+  },
+  "s02_promise_2_title": {
+    "text": "ಯಾವಾಗಲೂ ನಿಮ್ಮ OTP ಅನ್ನು ಯಾರಿಗೂ ಹೇಳಬೇಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s02_promise_2_desc": {
+    "text": "ಸಹಾಯಕ ಎಂದಿಗೂ ನಿಮ್ಮ OTP ಅಥವಾ PIN ಅನ್ನು ಕೇಳುವುದಿಲ್ಲ.",
+    "status": "TODO-REVIEW"
+  },
+  "s02_promise_3_title": {
+    "text": "ನಿಮ್ಮ ಮಾಹಿತಿಯನ್ನು ಯಾವಾಗ ಬೇಕಾದರೂ ಅಳಿಸಿಹಾಕಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s02_promise_3_desc": {
+    "text": "ಯಾವುದನ್ನೂ ಉಳಿಸದೆಯೂ ನೀವು ಅಪ್ಲಿಕೇಶನ್ ಬಳಸಬಹುದು.",
+    "status": "TODO-REVIEW"
+  },
+  "s02_agree_btn": {
+    "text": "ಸರಿ, ನನಗೆ ಒಪ್ಪಿಗೆಯಿದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s02_guest_btn": {
+    "text": "ಮಾಹಿತಿ ಉಳಿಸದೆ ಬಳಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s02_full_policy_link": {
+    "text": "ಪೂರ್ಣ ನಿಯಮಗಳನ್ನು ಓದಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s02_policy_title": {
+    "text": "ಗೌಪ್ಯತಾ ನೀತಿ (ಸರಳ ಭಾಷೆಯಲ್ಲಿ)",
+    "status": "TODO-REVIEW"
+  },
+  "s02_policy_body": {
+    "text": "ಸಹಾಯಕ ನಿಮಗೆ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಮತ್ತು ಸಿದ್ಧಪಡಿಸಲು ಮಾತ್ರ ಸಹಾಯ ಮಾಡುತ್ತದೆ. ನಾವು ಸರ್ಕಾರಿ ಅರ್ಜಿಗಳನ್ನು ಸಲ್ಲಿಸುವುದಿಲ್ಲ, ಆಧಾರ್ ಅಥವಾ ಬ್ಯಾಂಕ್ ಪಿನ್‌ಗಳನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ ಮತ್ತು ನಿಮ್ಮ ಒಪ್ಪಿಗೆಯಿಲ್ಲದೆ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ಉಳಿಸುವುದಿಲ್ಲ.",
+    "status": "TODO-REVIEW"
+  },
+  "s03_title": {
+    "text": "ಮೈಕ್ರೋಫೋನ್ ಅನುಮತಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s03_heading": {
+    "text": "ನಿಮ್ಮ ಮಾತು ಕೇಳಲು ನಮಗೆ ಮೈಕ್ ಅನುಮತಿ ಬೇಕು",
+    "status": "TODO-REVIEW"
+  },
+  "s03_body": {
+    "text": "ನೀವು ಧ್ವನಿಯ ಮೂಲಕ ಮಾತನಾಡಲು ಬಯಸಿದರೆ ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಮೈಕ್ರೋಫೋನ್ ಅನುಮತಿ ನೀಡಿ. ಬದಲಿಗೆ ನೀವು ಟೈಪ್ ಕೂಡ ಮಾಡಬಹುದು.",
+    "status": "TODO-REVIEW"
+  },
+  "s03_allow_btn": {
+    "text": "ಮೈಕ್ರೋಫೋನ್ ಅನುಮತಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s03_type_instead_btn": {
+    "text": "ಬೇಡ, ಬರೆಯುತ್ತೇನೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s03_denied_title": {
+    "text": "ಯಾವ ತೊಂದರೆಯಿಲ್ಲ, ನೀವು ಬರೆಯಬಹುದು",
+    "status": "TODO-REVIEW"
+  },
+  "s03_denied_steps_title": {
+    "text": "ಮೈಕ್ ಅನ್ನು ನಂತರ ಆನ್ ಮಾಡುವುದು ಹೇಗೆ:",
+    "status": "TODO-REVIEW"
+  },
+  "s03_denied_step_1": {
+    "text": "1. ವಿಳಾಸ ಪಟ್ಟಿಯಲ್ಲಿರುವ ಬೀಗ (🔒) ಚಿನ್ಹೆಯನ್ನು ಸ್ಪರ್ಶಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s03_denied_step_2": {
+    "text": "2. 'Microphone' ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು 'Allow' ನೀಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s03_denied_step_3": {
+    "text": "3. ಈ ಪುಟವನ್ನು ಮತ್ತೊಮ್ಮೆ ಲೋಡ್ ಮಾಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s03_simulate_denied": {
+    "text": "ಮೈಕ್ ನಿರಾಕರಿಸಿದ ಸ್ಥಿತಿಯನ್ನು ನೋಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s04_title": {
+    "text": "ಮುಖಪುಟ",
+    "status": "TODO-REVIEW"
+  },
+  "s04_greeting": {
+    "text": "ನಮಸ್ತೆ! ಇಂದು ನಾನು ನಿಮಗೆ ಹೇಗೆ ಸಹಾಯ ಮಾಡಲಿ?",
+    "status": "TODO-REVIEW"
+  },
+  "s04_guest_banner_title": {
+    "text": "ಅತಿಥಿ ಮೋಡ್ ಚಾಲ್ತಿಯಲ್ಲಿದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s04_guest_banner_body": {
+    "text": "ಈ ಸಾಧನದಲ್ಲಿ ಅಥವಾ ಸರ್ವರ್‌ನಲ್ಲಿ ಯಾವುದೇ ಮಾಹಿತಿ ಉಳಿಯುತ್ತಿಲ್ಲ.",
+    "status": "TODO-REVIEW"
+  },
+  "s04_mic_label": {
+    "text": "ಮಾತನಾಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s04_mic_hint_idle": {
+    "text": "ಮಾತನಾಡಿ ಕೇಳಲು ಸ್ಪರ್ಶಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s04_mic_hint_listening": {
+    "text": "ಕೇಳಿಸಿಕೊಳ್ಳಲಾಗುತ್ತಿದೆ… ನಿಲ್ಲಿಸಲು ಮತ್ತೊಮ್ಮೆ ಸ್ಪರ್ಶಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s04_mic_hint_processing": {
+    "text": "ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲಾಗುತ್ತಿದೆ…",
+    "status": "TODO-REVIEW"
+  },
+  "s04_mic_hint_error": {
+    "text": "ಮೈಕ್ ಅನುಮತಿ ಬೇಕು ಅಥವಾ ಮಾತು ಕೇಳಿಸಲಿಲ್ಲ",
+    "status": "TODO-REVIEW"
+  },
+  "s04_mic_cycle_note": {
+    "text": "ಸ್ಥಿತಿಗಳನ್ನು ನೋಡಲು ಮೈಕ್ ಸ್ಪರ್ಶಿಸಿ ಅಥವಾ ನಿಮ್ಮ ಪ್ರಶ್ನೆ ಟೈಪ್ ಮಾಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s04_tiles_heading": {
+    "text": "ನೀವು ಏನು ಮಾಡಲು ಬಯಸುತ್ತೀರಿ?",
+    "status": "TODO-REVIEW"
+  },
+  "tile_scan": {
+    "text": "ದಾಖಲೆ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "tile_schemes": {
+    "text": "ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ",
+    "status": "TODO-REVIEW"
+  },
+  "tile_form": {
+    "text": "ಅರ್ಜಿ ಸಹಾಯ",
+    "status": "TODO-REVIEW"
+  },
+  "tile_scam": {
+    "text": "ಸಂದೇಶ ಪರಿಶೀಲಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "tile_guide": {
+    "text": "ಪೋರ್ಟಲ್ ಮಾರ್ಗದರ್ಶಿ",
+    "status": "TODO-REVIEW"
+  },
+  "tile_papers": {
+    "text": "ನನ್ನ ದಾಖಲೆಗಳು",
+    "status": "TODO-REVIEW"
+  },
+  "tile_guest_badge": {
+    "text": "ಒಪ್ಪಿಗೆ ಬೇಕು",
+    "status": "TODO-REVIEW"
+  },
+  "s16_title": {
+    "text": "ಸಹಾಯ ಮತ್ತು ಸಹಾಯವಾಣಿಗಳು",
+    "status": "TODO-REVIEW"
+  },
+  "s16_intro": {
+    "text": "ನಿಮಗೆ ಸಂದೇಹವಿದ್ದಾಗ ಅಥವಾ ಗೊಂದಲವಿದ್ದಾಗ ವಿಶ್ವಾಸಾರ್ಹ ಮಾನವ ಸಹಾಯ ಪಡೆಯಿರಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s16_helplines_heading": {
+    "text": "ಖಚಿತಪಡಿಸಿದ ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆಗಳು",
+    "status": "TODO-REVIEW"
+  },
+  "s16_call_prefix": {
+    "text": "ಕರೆ ಮಾಡಿ:",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_1930_title": {
+    "text": "1930 — ಸೈಬರ್ ವಂಚನೆ ಸಹಾಯವಾಣಿ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_1930_desc": {
+    "text": "ಅನುಮಾನಾಸ್ಪದ SMS, ನಕಲಿ ಲಿಂಕ್‌ಗಳು ಅಥವಾ ಹಣದ ವಂಚನೆ ವರದಿ ಮಾಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_112_title": {
+    "text": "112 — ತುರ್ತು ಸಹಾಯವಾಣಿ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_112_desc": {
+    "text": "ಪೊಲೀಸ್, ಆಂಬುಲೆನ್ಸ್, ಅಥವಾ ತುರ್ತು ಸಹಾಯ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_14555_title": {
+    "text": "14555 — ಆಯುಷ್ಮಾನ್ ಭಾರತ್ ಸಹಾಯವಾಣಿ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_14555_desc": {
+    "text": "ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಮತ್ತು ಆಸ್ಪತ್ರೆ ಯೋಜನೆಗಳ ಮಾರ್ಗದರ್ಶನ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_14567_title": {
+    "text": "14567 — ಎಲ್ಡರ್‌ಲೈನ್ (ಹಿರಿಯ ನಾಗರಿಕರ ಸಹಾಯವಾಣಿ)",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_14567_desc": {
+    "text": "ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ಸಹಾಯ (ಬೆಳಿಗ್ಗೆ 8 ರಿಂದ ರಾತ್ರಿ 8)",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_181_title": {
+    "text": "181 — ಮಹಿಳಾ ಸಹಾಯವಾಣಿ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_181_desc": {
+    "text": "ಮಹಿಳೆಯರಿಗೆ ದಿನದ 24 ಗಂಟೆಯೂ ತುರ್ತು ಮತ್ತು ತುರ್ತಲ್ಲದ ಸಹಾಯ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_nsap_title": {
+    "text": "1800-111-555 — NSAP ಪಿಂಚಣಿ ಸಹಾಯವಾಣಿ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_nsap_desc": {
+    "text": "ವೃದ್ಧಾಪ್ಯ, ವಿಧವೆ ಮತ್ತು ಅಂಗವಿಕಲ ಪಿಂಚಣಿ ಸಹಾಯ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_1967_title": {
+    "text": "1967 — ಪಡಿತರ ಮತ್ತು ಆಹಾರ ಸಹಾಯವಾಣಿ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_1967_desc": {
+    "text": "ಪಡಿತರ ಚೀಟಿ ಮತ್ತು ಆಹಾರ ಧಾನ್ಯಗಳ ಸಹಾಯ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_155261_title": {
+    "text": "155261 — ಪಿಎಂ-ಕಿಸಾನ್ ಸಹಾಯವಾಣಿ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_155261_desc": {
+    "text": "ಪಿಎಂ-ಕಿಸಾನ್ ಕಂತಿನ ಮಾಹಿತಿ ಮತ್ತು ರೈತರಿಗೆ ಸಹಾಯ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_kcc_title": {
+    "text": "1800-180-1551 — ಕಿಸಾನ್ ಕಾಲ್ ಸೆಂಟರ್",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_kcc_desc": {
+    "text": "ಕೃಷಿ ಸಲಹೆ ಮತ್ತು ಯೋಜನೆಗಳ ಸಹಾಯ (ಬೆಳಿಗ್ಗೆ 6 ರಿಂದ ರಾತ್ರಿ 10)",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_jansuraksha_title": {
+    "text": "1800-180-1111 — ಜನಸುರಕ್ಷಾ ಸಹಾಯವಾಣಿ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_jansuraksha_desc": {
+    "text": "PMSBY ಅಪಘಾತ ವಿಮೆ, PMJJBY ಜೀವ ವಿಮೆ, APY ಮತ್ತು ಜನ್-ಧನ್ ಸಹಾಯ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_1947_title": {
+    "text": "1947 — ಆಧಾರ್ (UIDAI) ಸಹಾಯವಾಣಿ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_1947_desc": {
+    "text": "ಆಧಾರ್ ನವೀಕರಣ, ನೋಂದಣಿ ಕೇಂದ್ರ ಮತ್ತು ನಿವಾಸಿಗಳ ಸಹಾಯ",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_pmayg_title": {
+    "text": "1800-233-1290 — ಗ್ರಾಮೀಣ ವಸತಿ (PMAY-G)",
+    "status": "TODO-REVIEW"
+  },
+  "help_line_pmayg_desc": {
+    "text": "PMAY-G ವಸತಿ ಸಹಾಯ ಮತ್ತು ದೂರುಗಳ ಪರಿಹಾರ",
+    "status": "TODO-REVIEW"
+  },
+  "s16_csc_heading": {
+    "text": "ಹತ್ತಿರದ ಸೇವಾ ಕೇಂದ್ರ (CSC)",
+    "status": "TODO-REVIEW"
+  },
+  "s16_csc_btn": {
+    "text": "ಹತ್ತಿರದ CSC / ಕಚೇರಿ ಹುಡುಕಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s16_csc_note": {
+    "text": "ಅಧಿಕೃತ CSC ಸ್ಥಳ ಪತ್ತೆ ವೆಬ್‌ಸೈಟ್ ತೆರೆಯುತ್ತದೆ.",
+    "status": "TODO-REVIEW"
+  },
+  "s16_saathi_btn": {
+    "text": "ಸಾಥಿ (ಸ್ನೇಹಿತರ) ಸಹಾಯ ಪಡೆಯಿರಿ (ಸಾರಾಂಶ ಹಂಚಿಕೊಳ್ಳಿ)",
+    "status": "TODO-REVIEW"
+  },
+  "s16_saathi_dialog_title": {
+    "text": "ಸಹಾಯಕರಿಗೆ ಏನು ಹಂಚಿಕೊಳ್ಳಬೇಕು ಎಂಬುದನ್ನು ಆರಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s16_saathi_dialog_body": {
+    "text": "ನೀವು ಆನ್ ಮಾಡುವವರೆಗೆ ಏನನ್ನೂ ಹಂಚಿಕೊಳ್ಳಲಾಗುವುದಿಲ್ಲ. ಆಧಾರ್ ಮತ್ತು OTP ಅನ್ನು ಎಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳುವುದಿಲ್ಲ.",
+    "status": "TODO-REVIEW"
+  },
+  "s16_saathi_share_confirm": {
+    "text": "ಆಯ್ಕೆ ಉಳಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s16_faq_heading": {
+    "text": "ಸಾಮಾನ್ಯವಾಗಿ ಕೇಳಲಾಗುವ ಪ್ರಶ್ನೆಗಳು",
+    "status": "TODO-REVIEW"
+  },
+  "help_faq_1_q": {
+    "text": "ಸಹಾಯಕ ನನ್ನ ಅರ್ತಿಯನ್ನು ಸಲ್ಲಿಸುತ್ತದೆಯೇ?",
+    "status": "TODO-REVIEW"
+  },
+  "help_faq_1_a": {
+    "text": "ಇಲ್ಲ. ಸಹಾಯಕ ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ಸಿದ್ಧತೆ ಮಾತ್ರ ಮಾಡುತ್ತದೆ. ಸರ್ಕಾರಿ ಇಲಾಖೆಯು ಅಂತಿಮ ನಿರ್ಧಾರ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ.",
+    "status": "TODO-REVIEW"
+  },
+  "help_faq_2_q": {
+    "text": "ನನ್ನ ಆಧಾರ್ ಸಂಖ್ಯೆ ಉಳಿಯುತ್ತದೆಯೇ?",
+    "status": "TODO-REVIEW"
+  },
+  "help_faq_2_a": {
+    "text": "ಇಲ್ಲ. ನಾವು ಎಂದಿಗೂ ಆಧಾರ್ ಸಂಖ್ಯೆಗಳು, OTP, PIN ಅಥವಾ ಬ್ಯಾಂಕ್ ವಿವರಗಳನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ.",
+    "status": "TODO-REVIEW"
+  },
+  "help_faq_3_q": {
+    "text": "ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದಿದ್ದರೆ ಏನು ಮಾಡುವುದು?",
+    "status": "TODO-REVIEW"
+  },
+  "help_faq_3_a": {
+    "text": "ನೀವು ಆಫ್‌ಲೈನ್ ಪುಟವನ್ನು ತೆರೆದು ನೇರವಾಗಿ 1930, 112 ಅಥವಾ 14555 ಗೆ ಕರೆ ಮಾಡಬಹುದು.",
+    "status": "TODO-REVIEW"
+  },
+  "s16_offline_preview_btn": {
+    "text": "ಆಫ್‌ಲೈನ್ ಸಹಾಯ ಪುಟ ತೆರೆಯಿರಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s19_title": {
+    "text": "ಆಫ್‌ಲೈನ್ ಸಹಾಯ",
+    "status": "TODO-REVIEW"
+  },
+  "s19_status_title": {
+    "text": "ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವಿಲ್ಲ",
+    "status": "TODO-REVIEW"
+  },
+  "s19_status_body": {
+    "text": "ನೀವು ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆಯೂ ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆಗಳಿಗೆ ಕರೆ ಮಾಡಬಹುದು ಮತ್ತು ನಿಮ್ಮ ಉಳಿಸಿದ ಪಟ್ಟಿಗಳನ್ನು ನೋಡಬಹುದು.",
+    "status": "TODO-REVIEW"
+  },
+  "s19_queue_note": {
+    "text": "ಗಮನಿಸಿ: ಇಂಟರ್ನೆಟ್ ಬಂದಾಗ ಕಳುಹಿಸುವ ಮಾಹಿತಿ ತಲುಪುತ್ತದೆ.",
+    "status": "TODO-REVIEW"
+  },
+  "s19_saved_heading": {
+    "text": "ಆಫ್‌ಲೈನ್ ಬಳಕೆಗಾಗಿ ಉಳಿಸಿದ ಪಟ್ಟಿಗಳು",
+    "status": "TODO-REVIEW"
+  },
+  "offline_mock_checklist_title": {
+    "text": "ಬೇಕಾದ ದಾಖಲೆಗಳ ಪಟ್ಟಿ (ಮಾದರಿ)",
+    "status": "TODO-REVIEW"
+  },
+  "offline_mock_checklist_desc": {
+    "text": "ಗುರುತಿನ ಚೀಟಿ, ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ, ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಪ್ರತಿ",
+    "status": "TODO-REVIEW"
+  },
+  "offline_mock_sheet_title": {
+    "text": "ಸಿದ್ಧತಾ ಹಾಳೆ (ಮಾದರಿ)",
+    "status": "TODO-REVIEW"
+  },
+  "offline_mock_sheet_desc": {
+    "text": "ಕಚೇರಿಗೆ ತೆಗೆದುಕೊಂಡು ಹೋಗಲು ಪಿಂಚಣಿ ಸಿದ್ಧತೆಯ ಸಾರಾಂಶ",
+    "status": "TODO-REVIEW"
+  },
+  "s19_retry_btn": {
+    "text": "ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "offline_banner_text": {
+    "text": "ನೀವು ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿದ್ದೀರಿ — ಸಹಾಯವಾಣಿಗಳು ಕೆಲಸ ಮಾಡುತ್ತವೆ.",
+    "status": "TODO-REVIEW"
+  },
+  "offline_banner_link": {
+    "text": "ಆಫ್‌ಲೈನ್ ಪುಟ ತೆರೆಯಿರಿ",
+    "status": "TODO-REVIEW"
+  },
+  "stub_phase_title": {
+    "text": "ಮುಂದಿನ ಹಂತದಲ್ಲಿ ಬರಲಿದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "stub_phase_body": {
+    "text": "ಮುಖಪುಟ, ಮೈಕ್ ಅನುಮತಿ, ಸಹಾಯ ಅಥವಾ ಆಫ್‌ಲೈನ್ ಪ್ರಯತ್ನಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "stub_back_home": {
+    "text": "ಮುಖಪುಟಕ್ಕೆ ಹಿಂತಿರುಗಿ",
+    "status": "TODO-REVIEW"
+  },
+  "stub_papers_guest_title": {
+    "text": "ಅತಿಥಿ ಮೋಡ್‌ನಲ್ಲಿ ದಾಖಲೆಗಳು ಉಳಿಯುವುದಿಲ್ಲ",
+    "status": "TODO-REVIEW"
+  },
+  "stub_papers_guest_body": {
+    "text": "ನಿಮ್ಮ ದಾಖಲೆಗಳು ಮತ್ತು ಮಾಹಿತಿಯನ್ನು ಉಳಿಸಲು, ದಯವಿಟ್ಟು ಒಪ್ಪಿಗೆಯ ಪರದೆಯನ್ನು ಪರಿಶೀಲಿಸಿ ಸ್ವೀಕರಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "stub_give_consent_btn": {
+    "text": "ಒಪ್ಪಿಗೆ ಪರದೆಯನ್ನು ತೆರೆಯಿರಿ",
+    "status": "TODO-REVIEW"
+  },
+  "disclaimer_guidance": {
+    "text": "ಸಹಾಯಕ್ ಕೇವಲ ಮಾರ್ಗದರ್ಶನ ನೀಡುತ್ತದೆ; ಅಂತಿಮ ಅರ್ಹತೆ ಮತ್ತು ನಿರ್ಧಾರಗಳನ್ನು ಸಂಬಂಧಪಟ್ಟ ಸರ್ಕಾರಿ ಇಲಾಖೆಯು ಮಾಡುತ್ತದೆ.",
+    "status": "TODO-REVIEW"
+  },
+  "err_invalid_input": {
+    "text": "ದಯವಿಟ್ಟು ನೀವು ಬರೆದ ಮಾಹಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "err_payload_too_large": {
+    "text": "ಕಳುಹಿಸಿದ ಮಾಹಿತಿ ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ. ದಯವಿಟ್ಟು ಸಣ್ಣ ಕಡತ ಅಥವಾ ಸಂದೇಶ ಕಳುಹಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "err_rate_limited": {
+    "text": "ಅತಿಯಾದ ಮನವಿಗಳು ಬಂದಿವೆ. ದಯವಿಟ್ಟು ಸ್ವಲ್ಪ ಹೊತ್ತಿನ ನಂತರ ಪ್ರಯತ್ನಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "err_unauthorised": {
+    "text": "ಮುಂದುವರಿಯಲು ದಯವಿಟ್ಟು ಸೈನ್ ಇನ್ ಮಾಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "err_forbidden": {
+    "text": "ಈ ಕೆಲಸ ಮಾಡಲು ನಿಮಗೆ ಅನುಮತಿ ಇಲ್ಲ.",
+    "status": "TODO-REVIEW"
+  },
+  "err_db_unavailable": {
+    "text": "ಸೇವೆ ತಾತ್ಕಾಲಿಕವಾಗಿ ಲಭ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ಸ್ವಲ್ಪ ಸಮಯದಲ್ಲಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "err_internal": {
+    "text": "ಏನೋ ತೊಂದರೆಯಾಗಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s05_title": {
+    "text": "ಸಹಾಯಕ್ ಬಳಿ ಕೇಳಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s05_welcome_bubble": {
+    "text": "ನಮಸ್ತೆ! ನಿಮ್ಮ ಪ್ರಶ್ನೆಯನ್ನು ಮಾತನಾಡಿ ಅಥವಾ ಕೆಳಗೆ ಟೈಪ್ ಮಾಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s05_cg_voice_notice": {
+    "text": "ಛತ್ತೀಸ್‌ಗಢಿ (ಬೀಟಾ): ಹಿಂದಿಯಲ್ಲಿ ಮಾತನಾಡಿ, ಬರವಣಿಗೆಯಲ್ಲಿ ಉತ್ತರ ಓದಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s05_chip_1": {
+    "text": "ನನಗೆ ಪಿಂಚಣಿ ಹೇಗೆ ಸಿಗುತ್ತದೆ?",
+    "status": "TODO-REVIEW"
+  },
+  "s05_chip_2": {
+    "text": "ಈ ದಾಖಲೆ ಏನು?",
+    "status": "TODO-REVIEW"
+  },
+  "s05_chip_3": {
+    "text": "ಈ SMS ನಿಜವೇ?",
+    "status": "TODO-REVIEW"
+  },
+  "s05_chips_label": {
+    "text": "ಸೂಚಿಸಿದ ಪ್ರಶ್ನೆಗಳು",
+    "status": "TODO-REVIEW"
+  },
+  "s05_heard_prefix": {
+    "text": "ನನಗೆ ಕೇಳಿಸಿದ್ದು:",
+    "status": "TODO-REVIEW"
+  },
+  "s05_heard_confirm_q": {
+    "text": "ಇದು ಸರಿಯೇ?",
+    "status": "TODO-REVIEW"
+  },
+  "s05_confirm_send": {
+    "text": "ಹೌದು, ಕೇಳಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s05_edit_text": {
+    "text": "ಬದಲಾಯಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s05_slow_toggle": {
+    "text": "ನಿಧಾನವಾದ ಧ್ವನಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s05_made_by_ai": {
+    "text": "AI ನಿಂದ ಮಾಡಲ್ಪಟ್ಟಿದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s05_input_label": {
+    "text": "ನಿಮ್ಮ ಪ್ರಶ್ನೆಯನ್ನು ಟೈಪ್ ಮಾಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s05_input_placeholder": {
+    "text": "ಇಲ್ಲಿ ಟೈಪ್ ಮಾಡಿ…",
+    "status": "TODO-REVIEW"
+  },
+  "s05_send_btn": {
+    "text": "ಕಳುಹಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s05_keyboard_toggle": {
+    "text": "ಬದಲು ಟೈಪ್ ಮಾಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s05_scan_shortcut": {
+    "text": "ಫೋಟೋ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s05_mic_unsupported": {
+    "text": "ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಧ್ವನಿ ಇನ್‌ಪುಟ್ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ. ನೀವು ಕೆಳಗೆ ಪ್ರಶ್ನೆ ಟೈಪ್ ಮಾಡಬಹುದು.",
+    "status": "TODO-REVIEW"
+  },
+  "s05_mic_denied": {
+    "text": "ಮೈಕ್ರೋಫೋನ್ ಅನುಮತಿ ನಿರಾಕರಿಸಲಾಗಿದೆ. ತೊಂದರೆಯಿಲ್ಲ, ಕೆಳಗೆ ಟೈಪ್ ಮಾಡಿ ಅಥವಾ ಸಹಾಯ ತೆರೆಯಿರಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s05_two_failures": {
+    "text": "ಮಾತು ಎರಡು ಬಾರಿ ಸ್ಪಷ್ಟವಾಗಿಲ್ಲ. ನೀವು ಕೆಳಗೆ ಟೈಪ್ ಮಾಡಬಹುದು ಅಥವಾ ಸಹಾಯ ತೆರೆಯಿರಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s05_feedback_prompt": {
+    "text": "ಪದಗಳು ಸರಿಯಾಗಿದ್ದವೆಯೇ?",
+    "status": "TODO-REVIEW"
+  },
+  "s05_feedback_thanks": {
+    "text": "ಧನ್ಯವಾದಗಳು!",
+    "status": "TODO-REVIEW"
+  },
+  "s05_action_schemes": {
+    "text": "ಯೋಜನೆಗಳನ್ನು ನೋಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s05_action_scan": {
+    "text": "ದಾಖಲೆ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s05_action_help": {
+    "text": "ಸಹಾಯ ಪಡೆಯಿರಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s05_action_form_help": {
+    "text": "ಫಾರ್ಮ್ ಸಹಾಯ",
+    "status": "TODO-REVIEW"
+  },
+  "s05_action_fraud_check": {
+    "text": "ಸಂದೇಶ ಪರಿಶೀಲಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s06_listening": {
+    "text": "ಈಗ ಮಾತನಾಡಿ, ನಾನು ಕೇಳುತ್ತಿದ್ದೇನೆ…",
+    "status": "TODO-REVIEW"
+  },
+  "s06_processing": {
+    "text": "ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲಾಗುತ್ತಿದೆ…",
+    "status": "TODO-REVIEW"
+  },
+  "s06_no_speech": {
+    "text": "ಏನೂ ಕೇಳಿಸಲಿಲ್ಲ, ದಯವಿಟ್ಟು ಮತ್ತೆ ಮಾತನಾಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s06_stop_btn": {
+    "text": "ನಿಲ್ಲಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_title": {
+    "text": "ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_progress_prefix": {
+    "text": "ಪ್ರಶ್ನೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_q_age": {
+    "text": "ನಿಮ್ಮ ವಯಸ್ಸು ಎಷ್ಟು?",
+    "status": "TODO-REVIEW"
+  },
+  "s09_age_unit": {
+    "text": "ವರ್ಷಗಳು",
+    "status": "TODO-REVIEW"
+  },
+  "s09_age_minus": {
+    "text": "ವಯಸ್ಸು ಕಡಿಮೆ ಮಾಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_age_plus": {
+    "text": "ವಯಸ್ಸು ಹೆಚ್ಚಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_q_gender": {
+    "text": "ನಿಮ್ಮ ಲಿಂಗ ಯಾವುದು?",
+    "status": "TODO-REVIEW"
+  },
+  "s09_gender_female": {
+    "text": "ಮಹಿಳೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_gender_male": {
+    "text": "ಪುರುಷ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_gender_other": {
+    "text": "ಇತರೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_q_income": {
+    "text": "ನಿಮ್ಮ ವಾರ್ಷಿಕ ಕುಟುಂಬದ ಆದಾಯ ಎಷ್ಟು?",
+    "status": "TODO-REVIEW"
+  },
+  "s09_income_below_1": {
+    "text": "ವರ್ಷಕ್ಕೆ ₹1 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_income_1_to_2": {
+    "text": "₹1 ಲಕ್ಷದಿಂದ ₹2 ಲಕ್ಷ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_income_2_to_5": {
+    "text": "₹2 ಲಕ್ಷದಿಂದ ₹5 ಲಕ್ಷ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_income_above_5": {
+    "text": "₹5 ಲಕ್ಷಕ್ಕಿಂತ ಹೆಚ್ಚು",
+    "status": "TODO-REVIEW"
+  },
+  "s09_q_occupation": {
+    "text": "ನೀವು ಏನು ಕೆಲಸ ಮಾಡುತ್ತೀರಿ?",
+    "status": "TODO-REVIEW"
+  },
+  "s09_occ_farmer": {
+    "text": "ರೈತ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_occ_worker": {
+    "text": "ಕೂಲಿ ಕಾರ್ಮಿಕ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_occ_homemaker": {
+    "text": "ಮನೆ ಕೆಲಸ ಮಾಡುವವರು",
+    "status": "TODO-REVIEW"
+  },
+  "s09_occ_elderly": {
+    "text": "ಹಿರಿಯ ನಾಗರಿಕರು / ನಿವೃತ್ತರು",
+    "status": "TODO-REVIEW"
+  },
+  "s09_occ_other": {
+    "text": "ಇತರೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_q_state": {
+    "text": "ನೀವು ಯಾವ ರಾಜ್ಯದಲ್ಲಿ ವಾಸಿಸುತ್ತಿದ್ದೀರಿ?",
+    "status": "TODO-REVIEW"
+  },
+  "s09_state_cg": {
+    "text": "ಛತ್ತೀಸ್‌ಗಢ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_state_other": {
+    "text": "ಬೇರೆ ರಾಜ್ಯ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_q_category": {
+    "text": "ನಿಮ್ಮ ವರ್ಗ ಯಾವುದು?",
+    "status": "TODO-REVIEW"
+  },
+  "s09_cat_sc": {
+    "text": "ಪರಿಶಿಷ್ಟ ಜಾತಿ (SC)",
+    "status": "TODO-REVIEW"
+  },
+  "s09_cat_st": {
+    "text": "ಪರಿಶಿಷ್ಟ ಪಂಗಡ (ST)",
+    "status": "TODO-REVIEW"
+  },
+  "s09_cat_obc": {
+    "text": "ಇತರೆ ಹಿಂದುಳಿದ ವರ್ಗ (OBC)",
+    "status": "TODO-REVIEW"
+  },
+  "s09_cat_general": {
+    "text": "ಸಾಮಾನ್ಯ ವರ್ಗ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_cat_bpl": {
+    "text": "ಬಡತನ ರೇಖೆಗಿಂತ ಕೆಳಗಿರುವವರು (BPL)",
+    "status": "TODO-REVIEW"
+  },
+  "s09_unknown_btn": {
+    "text": "ನನಗೆ ಗೊತ್ತಿಲ್ಲ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_skip_btn": {
+    "text": "ಬಿಟ್ಟುಬಿಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_next_btn": {
+    "text": "ಮುಂದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s10_title": {
+    "text": "ಸಿಗಬಹುದಾದ ಯೋಜನೆಗಳು",
+    "status": "TODO-REVIEW"
+  },
+  "s10_results_count_suffix": {
+    "text": "ಯೋಜನೆಗಳು ಹೊಂದಿಕೆಯಾಗಬಹುದು",
+    "status": "TODO-REVIEW"
+  },
+  "s10_status_may_match": {
+    "text": "ಹೊಂದಿಕೆಯಾಗಬಹುದು",
+    "status": "TODO-REVIEW"
+  },
+  "s10_status_needs_info": {
+    "text": "ಹೆಚ್ಚಿನ ಮಾಹಿತಿ ಬೇಕಾಗಿದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s10_sample_badge": {
+    "text": "ಮಾದರಿ ನಮೂನೆ (ನಿಜವಾದ ಯೋಜನೆಯಲ್ಲ)",
+    "status": "TODO-REVIEW"
+  },
+  "s10_conditions_heading": {
+    "text": "ನಿಯಮಗಳ ಪರಿಶೀಲನೆ:",
+    "status": "TODO-REVIEW"
+  },
+  "s10_cond_match": {
+    "text": "ಹೊಂದಿಕೆಯಾಗುತ್ತದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s10_cond_needs_check": {
+    "text": "ಪರಿಶೀಲಿಸಬೇಕು",
+    "status": "TODO-REVIEW"
+  },
+  "s10_cond_no_match": {
+    "text": "ಹೊಂದಿಕೆಯಾಗುವುದಿಲ್ಲ",
+    "status": "TODO-REVIEW"
+  },
+  "s10_docs_heading": {
+    "text": "ಬೇಕಾಗುವ ದಾಖಲೆಗಳು (ನಿಮ್ಮ ಬಳಿ ಇರುವುದನ್ನು ಗುರುತು ಹಾಕಿ):",
+    "status": "TODO-REVIEW"
+  },
+  "s10_docs_none": {
+    "text": "ಯಾವುದೇ ವಿಶೇಷ ದಾಖಲೆಯನ್ನು ಸೂಚಿಸಿಲ್ಲ.",
+    "status": "TODO-REVIEW"
+  },
+  "s10_source_label": {
+    "text": "ಮೂಲ:",
+    "status": "TODO-REVIEW"
+  },
+  "s10_verified_label": {
+    "text": "ಕೊನೆಯದಾಗಿ ಪರಿಶೀಲಿಸಿದ್ದು:",
+    "status": "TODO-REVIEW"
+  },
+  "s10_official_link_btn": {
+    "text": "ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್ ತೆರೆಯಿರಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s10_scan_docs_btn": {
+    "text": "ನನ್ನ ಕಾಗದಪತ್ರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s10_form_help_btn": {
+    "text": "ಫಾರ್ಮ್ ಸಹಾಯ",
+    "status": "TODO-REVIEW"
+  },
+  "s10_edit_answers_btn": {
+    "text": "ಉತ್ತರಗಳನ್ನು ಬದಲಾಯಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s10_benefit_gap_title": {
+    "text": "ಅಂದೇಹವಾದ ವಾರ್ಷಿಕ ಲಾಭ (ಅಂದಾಜು ಮಾತ್ರ)",
+    "status": "TODO-REVIEW"
+  },
+  "s10_benefit_gap_body": {
+    "text": "ಹೊಂದಿಕೆಯಾದ ಯೋಜನೆಗಳಿಂದ ಬರುವ ಒಟ್ಟು ಅಂದಾಜು ವಾರ್ಷಿಕ ಮೊತ್ತ:",
+    "status": "TODO-REVIEW"
+  },
+  "s10_empty_title": {
+    "text": "ಯಾವುದೇ ಯೋಜನೆ ಸಿಕ್ಕಿಲ್ಲ",
+    "status": "TODO-REVIEW"
+  },
+  "s10_empty_body": {
+    "text": "ಹೆಚ್ಚಿನ ವಿವರಗಳನ್ನು ನೀಡಿದರೆ ಸರಿಯಾದ ಯೋಜನೆ ಸಿಗಬಹುದು. ನೀವು ಉತ್ತರಗಳನ್ನು ಬದಲಾಯಿಸಬಹುದು ಅಥವಾ ಸಹಾಯಕರನ್ನು ಕೇಳಬಹುದು.",
+    "status": "TODO-REVIEW"
+  },
+  "s10_field_age": {
+    "text": "ವಯಸ್ಸು",
+    "status": "TODO-REVIEW"
+  },
+  "s10_field_gender": {
+    "text": "ಲಿಂಗ",
+    "status": "TODO-REVIEW"
+  },
+  "s10_field_income_band": {
+    "text": "ಆದಾಯ",
+    "status": "TODO-REVIEW"
+  },
+  "s10_field_occupation": {
+    "text": "ಉದ್ಯೋಗ",
+    "status": "TODO-REVIEW"
+  },
+  "s10_field_state": {
+    "text": "ರಾಜ್ಯ",
+    "status": "TODO-REVIEW"
+  },
+  "s10_field_category": {
+    "text": "ವರ್ಗ",
+    "status": "TODO-REVIEW"
+  },
+  "s10_field_marital_status": {
+    "text": "ವೈವಾಹಿಕ ಸ್ಥಿತಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s07_title": {
+    "text": "ದಾಖಲೆಯನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s07_frame_hint": {
+    "text": "ಉತ್ತಮ ಬೆಳಕಿನಲ್ಲಿ, ಸಂಪೂರ್ಣ ಕಾಗದವನ್ನು ಚೌಕಟ್ಟಿನ ಒಳಗೆ ಇರಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s07_take_photo_btn": {
+    "text": "📷 ಫೋಟೋ ತೆಗೆیಿರಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s07_gallery_btn": {
+    "text": "🖼️ ಗ್ಯಾಲರಿಯಿಂದ ಆರಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s07_pdf_btn": {
+    "text": "📄 PDF ಆರಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s07_live_camera_btn": {
+    "text": "ಲೈವ್ ಕ್ಯಾಮೆರಾ ತೆರೆಯಿರಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s07_capture_frame_btn": {
+    "text": "ಈ ಫೋಟೋ ತೆಗೆದುಕೊಳ್ಳಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s07_camera_denied": {
+    "text": "ಕ್ಯಾಮೆರಾ ಅನುಮತಿ ನಿರಾಕರಿಸಲಾಗಿದೆ. ನೀವು ಗ್ಯಾಲರಿಯಿಂದ ಫೋಟೋ ಆಯ್ಕೆ ಮಾಡಬಹುದು.",
+    "status": "TODO-REVIEW"
+  },
+  "s07_err_file_type": {
+    "text": "ಈ ಫೈಲ್ ತೆರೆಯಲು ಆಗುವುದಿಲ್ಲ. ದಯವಿಟ್ಟು JPG, PNG ಅಥವಾ PDF ಆಯ್ಕೆಮಾಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s07_err_file_size": {
+    "text": "ಫೈಲ್ 10 MB ಗಿಂತ ಕಡಿಮೆ ಇರಬೇಕು. ದಯವಿಟ್ಟು ಸಣ್ಣ ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s07_err_pdf_size": {
+    "text": "PDF ಕಡತವು 1 MB ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆ ಇರಬೇಕು.",
+    "status": "TODO-REVIEW"
+  },
+  "s07_retake_title": {
+    "text": "ಫೋಟೋ ಸ್ಪಷ್ಟವಾಗಿಲ್ಲ, ದಯವಿಟ್ಟು ಮತ್ತೆ ತೆಗೆಯಿರಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s07_tip_too_small": {
+    "text": "ಫೋಟೋ ತುಂಬಾ ಚಿಕ್ಕದಾಗಿದೆ. ಫೋನ್ ಅನ್ನು ಹತ್ತಿರ ಹಿಡಿದು ಸ್ಪಷ್ಟವಾದ ಫೋಟೋ ತೆಗೆಯಿರಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s07_tip_too_dark": {
+    "text": "ತುಂಬಾ ಕತ್ತಲೆಯಾಗಿದೆ. ದಯವಿಟ್ಟು ಉತ್ತಮ ಬೆಳಕಿನಲ್ಲಿ ಫೋಟೋ ತೆಗೆಯಿರಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s07_tip_too_bright": {
+    "text": "ತುಂಬಾ ಬೆಳಕು ಅಥವಾ ಹೊಳಪಿದೆ. ಕಾಗದದ ಮೇಲೆ ನೇರ ಬೆಳಕು ಬೀಳದಂತೆ ನೋಡಿಕೊಳ್ಳಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s07_tip_too_blurry": {
+    "text": "ಫೋಟೋ ಮಸುಕಾಗಿದೆ. ಫೋನ್ ಅನ್ನು ಗಟ್ಟಿಯಾಗಿ ಹಿಡಿದು ಮತ್ತೆ ತೆಗೆಯಿರಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s07_aadhaar_warn_title": {
+    "text": "ಆಧಾರ್ ಸಂಖ್ಯೆಯನ್ನು ಮುಚ್ಚಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s07_aadhaar_warn_body": {
+    "text": "ನಾವು ಆಧಾರ್ ಸಂಖ್ಯೆಗಳನ್ನು ಉಳಿಸುವುದಿಲ್ಲ. ನಿಮ್ಮ ಆಧಾರ್ ಸಂಖ್ಯೆ ಕಾಣಿಸುತ್ತಿದ್ದರೆ, ಸ್ಕ್ಯಾನ್ ಮಾಡುವ ಮೊದಲು ಕೆಳಗಿನ ಮುಚ್ಚುವ ಪಟ್ಟಿಯನ್ನು ಬಳಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s07_cover_toggle_on": {
+    "text": "ಆಧಾರ್ ಮುಚ್ಚುವ ಪಟ್ಟಿಯನ್ನು ಸೇರಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s07_cover_toggle_off": {
+    "text": "ಮುಚ್ಚುವ ಪಟ್ಟಿಯನ್ನು ತೆಗೆದುಹಾಕಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s07_preview_title": {
+    "text": "ನಿಮ್ಮ ಫೋಟೋ ಪರಿಶೀಲಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s07_use_photo_btn": {
+    "text": "ಚೆನ್ನಾಗಿದೆ, ಕಾಗದ ಓದಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s07_retake_btn": {
+    "text": "ಮತ್ತೆ ಫೋಟೋ ತೆಗೆಯಿರಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s07_processing": {
+    "text": "ನಿಮ್ಮ ಕಾಗದವನ್ನು ಓದಲಾಗುತ್ತಿದೆ… ದಯವಿಟ್ಟು ನಿರೀಕ್ಷಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s08_title": {
+    "text": "ದಾಖಲೆಯ ವಿವರಗಳು",
+    "status": "TODO-REVIEW"
+  },
+  "s08_type_income": {
+    "text": "ಇದು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರದಂತೆ ಕಾಣುತ್ತಿದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s08_type_identity": {
+    "text": "ಇದು ಗುರುತಿನ ಚೀಟಿಯಂತೆ ಕಾಣುತ್ತಿದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s08_type_other": {
+    "text": "ಇದು ಅಧಿಕೃತ ದಾಖಲೆಯಂತೆ ಕಾಣುತ್ತಿದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s08_conf_high": {
+    "text": "ಉತ್ತಮ ಭರವಸೆ ಇದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s08_conf_medium": {
+    "text": "ಇರಬಹುದು",
+    "status": "TODO-REVIEW"
+  },
+  "s08_conf_low": {
+    "text": "ಕಡಿಮೆ ಭರವಸೆ — ದಯವಿಟ್ಟು ಎಚ್ಚರಿಕೆಯಿಂದ ಪರಿಶೀಲಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s08_fields_heading": {
+    "text": "ತೆಗೆದ ವಿವರಗಳು (ಯಾವುದಾದರೂ ತಪ್ಪಾಗಿದ್ದರೆ ಬದಲಾಯಿಸಿ):",
+    "status": "TODO-REVIEW"
+  },
+  "s08_field_name": {
+    "text": "ಹೆಸರು",
+    "status": "TODO-REVIEW"
+  },
+  "s08_field_dob": {
+    "text": "ಹುಟ್ಟಿದ ದಿನಾಂಕ",
+    "status": "TODO-REVIEW"
+  },
+  "s08_field_id_number": {
+    "text": "ಐಡಿ / ಉಲ್ಲೇಖ ಸಂಖ್ಯೆ (ಆಧಾರ್ ಮುಚ್ಚಲಾಗಿದೆ)",
+    "status": "TODO-REVIEW"
+  },
+  "s08_field_date": {
+    "text": "ದಾಖಲೆ ದಿನಾಂಕ",
+    "status": "TODO-REVIEW"
+  },
+  "s08_field_amount": {
+    "text": "ಮೊತ್ತ",
+    "status": "TODO-REVIEW"
+  },
+  "s08_field_address": {
+    "text": "ವಿಳಾಸ",
+    "status": "TODO-REVIEW"
+  },
+  "s08_confirm_checkbox": {
+    "text": "ನಾನು ಈ ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಖಚಿತಪಡಿಸಿದ್ದೇನೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s08_confirm_continue_btn": {
+    "text": "ಖಚಿತಪಡಿಸಲಾಗಿದೆ, ಮುಂದುವರಿಯಿರಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s08_confirm_required_hint": {
+    "text": "ಮುಂದುವರಿಯುವ ಮೊದಲು ದಯವಿಟ್ಟು ಮೇಲಿನ ಖಚಿತಪಡಿಸುವ ಬಾಕ್ಸ್ ಅನ್ನು ಗುರುತು ಮಾಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s08_explanation_heading": {
+    "text": "ಇದರ ಸರಳ ಅರ್ಥ ಏನು:",
+    "status": "TODO-REVIEW"
+  },
+  "s08_steps_heading": {
+    "text": "ಮುಂದೆ ಏನು ಮಾಡಬೇಕು:",
+    "status": "TODO-REVIEW"
+  },
+  "s08_authenticity_note": {
+    "text": "ಇದು ಕೇವಲ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಮಾತ್ರ. ದಾಖಲೆ ಅಸಲಿಯೇ ಎಂದು ನಮಗೆ ಪರಿಶೀಲಿಸಲು ಆಗುವುದಿಲ್ಲ.",
+    "status": "TODO-REVIEW"
+  },
+  "s08_scan_another_btn": {
+    "text": "ಮತ್ತೊಂದು ದಾಖಲೆ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s08_gap_heading": {
+    "text": "ದಾಖಲೆಯ ಕೊರತೆ ಪರಿಶೀಲನೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s08_gap_have": {
+    "text": "ನಿಮ್ಮ ಬಳಿ ಇದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s08_gap_missing": {
+    "text": "ಕಾಣೆಯಾಗಿದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s08_gap_check": {
+    "text": "ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ (ವ್ಯತ್ಯಾಸ ಕಂಡುಬಂದಿದೆ)",
+    "status": "TODO-REVIEW"
+  },
+  "s08_gap_none": {
+    "text": "ಯಾವುದೂ ಇಲ್ಲ",
+    "status": "TODO-REVIEW"
+  },
+  "s08_mismatch_name": {
+    "text": "ಎರಡು ಸ್ಕ್ಯಾನ್ ಮಾಡಿದ ದಾಖಲೆಗಳಲ್ಲಿ ಹೆಸರು ಬೇರೆ ಬೇರೆಯಾಗಿದೆ — ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s08_mismatch_dob": {
+    "text": "ಎರಡು ಸ್ಕ್ಯಾನ್ ಮಾಡಿದ ದಾಖಲೆಗಳಲ್ಲಿ ಹುಟ್ಟಿದ ದಿನಾಂಕ ಬೇರೆ ಬೇರೆಯಾಗಿದೆ — ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "val_err_age": {
+    "text": "ದಯವಿಟ್ಟು ವಯಸ್ಸನ್ನು ಪರಿಶೀಲಿಸಿ (0 ರಿಂದ 120 ರವರೆಗೆ ಪೂರ್ಣ ಸಂಖ್ಯೆ ಇರಬೇಕು).",
+    "status": "TODO-REVIEW"
+  },
+  "val_err_phone": {
+    "text": "ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯು 6 ರಿಂದ 9 ರವರೆಗೆ ಪ್ರಾರಂಭವಾಗುವ 10 ಅಂಕೆಗಳನ್ನು ಹೊಂದಿರಬೇಕು. ದಯವಿಟ್ಟು ಒಮ್ಮೆ ಪರಿಶೀಲಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "val_err_aadhaar": {
+    "text": "ಆಧಾರ್ 12 ಅಂಕೆಗಳನ್ನು ಹೊಂದಿದೆ. ದಯವಿಟ್ಟು ಒಮ್ಮೆ ಪರಿಶೀಲಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "val_err_ifsc": {
+    "text": "IFSC ಕೋಡ್ ವಿಭಿನ್ನವಾಗಿ ಕಾಣಿಸುತ್ತಿದೆ (ಉದಾಹರಣೆಗೆ SBIN0001234). ದಯವಿಟ್ಟು ನಿಮ್ಮ ಪಾಸ್ ಬುಕ್ ಪರಿಶೀಲಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "val_err_bank_account": {
+    "text": "ಖಾತೆ ಸಂಖ್ಯೆಯು ತುಂಬಾ ಚಿಕ್ಕದಾಗಿದೆ ಅಥವಾ ದೊಡ್ಡದಾಗಿದೆ (9 ರಿಂದ 18 ಅಂಕೆಗಳು).",
+    "status": "TODO-REVIEW"
+  },
+  "val_err_date": {
+    "text": "ದಯವಿಟ್ಟು ಹಿಂದಿನ ಸರಿಯಾದ ದಿನಾಂಕವನ್ನು ನಮೂದಿಸಿ (YYYY-MM-DD ಅಥವಾ DD/MM/YYYY).",
+    "status": "TODO-REVIEW"
+  },
+  "val_err_pincode": {
+    "text": "PIN ಕೋಡ್ 6 ಅಂಕೆಗಳನ್ನು ಹೊಂದಿದೆ. ದಯವಿಟ್ಟು ಒಮ್ಮೆ ಪರಿಶೀಲಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "val_err_income": {
+    "text": "ದಯವಿಟ್ಟು ಸರಿಯಾದ ವಾರ್ಷಿಕ ಆದಾಯವನ್ನು ನಮೂದಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "val_err_message": {
+    "text": "ದಯವಿಟ್ಟು ಸಂದೇಶವನ್ನು ಹಾಕಿ ಅಥವಾ ಟೈಪ್ ಮಾಡಿ (1 ರಿಂದ 2,000 ಅಕ್ಷರಗಳು).",
+    "status": "TODO-REVIEW"
+  },
+  "val_err_name": {
+    "text": "ದಯವಿಟ್ಟು ಹೆಸರನ್ನು ಪರಿಶೀಲಿಸಿ (1 ರಿಂದ 100 ಅಕ್ಷರಗಳು).",
+    "status": "TODO-REVIEW"
+  },
+  "s11_title": {
+    "text": "ಫಾರ್ಮ್ ಸಹಾಯಕ",
+    "status": "TODO-REVIEW"
+  },
+  "s11_form_title": {
+    "text": "ಪಿಂಚಣಿ ಅರ್ಜಿ ಸಿದ್ಧತಾ ಪತ್ರ",
+    "status": "TODO-REVIEW"
+  },
+  "s11_progress_prefix": {
+    "text": "ಪ್ರಶ್ನೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s11_what_is_this": {
+    "text": "ಇದು ಎಂದರೇನು?",
+    "status": "TODO-REVIEW"
+  },
+  "s11_q_name": {
+    "text": "ಅರ್ಜಿದಾರರ ಪೂರ್ಣ ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s11_help_name": {
+    "text": "ನಿಮ್ಮ ಗುರುತಿನ ಚೀಟಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್ ಬುಕ್ ನಲ್ಲಿರುವಂತೆ ಸರಿಯಾದ ಹೆಸರನ್ನು ಬರೆಯಿರಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s11_q_dob": {
+    "text": "ಹುಟ್ಟಿದ ದಿನಾಂಕವನ್ನು ನಮೂದಿಸಿ (YYYY-MM-DD)",
+    "status": "TODO-REVIEW"
+  },
+  "s11_help_dob": {
+    "text": "ನಿಮ್ಮ ಹುಟ್ಟಿದ ದಿನಾಂಕವನ್ನು ನಮೂದಿಸಿ, ಉದಾಹರಣೆಗೆ 1958-05-14 ಅಥವಾ 14/05/1958.",
+    "status": "TODO-REVIEW"
+  },
+  "s11_q_age": {
+    "text": "ನಿಮ್ಮ ವಯಸ್ಸು ಎಷ್ಟು?",
+    "status": "TODO-REVIEW"
+  },
+  "s11_help_age": {
+    "text": "ನಿಮ್ಮ ವಯಸ್ಸನ್ನು ವರ್ಷಗಳಲ್ಲಿ ನಮೂದಿಸಿ, ಉದಾಹರಣೆಗೆ 65.",
+    "status": "TODO-REVIEW"
+  },
+  "s11_q_phone": {
+    "text": "10 ಅಂಕಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s11_help_phone": {
+    "text": "ನಿಮ್ಮ ಅಥವಾ ನಿಮ್ಮ ಕುಟುಂಬದವರ ಚಾಲ್ತಿಯಲ್ಲಿರುವ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ (6–9 ರಿಂದ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ).",
+    "status": "TODO-REVIEW"
+  },
+  "s11_q_aadhaar": {
+    "text": "12 ಅಂಕಿಯ ಆಧಾರ್ ನಮೂದಿಸಿ (ಕೊನೆಯ 4 ಅಂಕೆಗಳು ಮಾತ್ರ ಕಾಣಿಸುತ್ತವೆ)",
+    "status": "TODO-REVIEW"
+  },
+  "s11_help_aadhaar": {
+    "text": "ನಿಮ್ಮ ಪತ್ರದಲ್ಲಿ ಕೊನೆಯ 4 ಅಂಕೆಗಳು ಮಾತ್ರ (XXXX XXXX 1234) ಕಾಣಿಸುತ್ತವೆ. ಸಂಪೂರ್ಣ ಆಧಾರ್ ಅನ್ನು ಎಲ್ಲಿಯೂ ಉಳಿಸಲಾಗುವುದಿಲ್ಲ.",
+    "status": "TODO-REVIEW"
+  },
+  "s11_aadhaar_never_saved_note": {
+    "text": "ಈ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಲಾಗುವುದಿಲ್ಲ. ಪತ್ರದಲ್ಲಿ ಕೊನೆಯ 4 ಅಂಕೆಗಳು ಮಾತ್ರ ಕಾಣಿಸುತ್ತವೆ.",
+    "status": "TODO-REVIEW"
+  },
+  "s11_q_ifsc": {
+    "text": "ಬ್ಯಾಂಕ್ IFSC ಕೋಡ್ ನಮೂದಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s11_help_ifsc": {
+    "text": "ನಿಮ್ಮ ಪಾಸ್ ಬುಕ್ ನ 1 ನೇ ಪುಟದಲ್ಲಿರುವ 11 ಅಕ್ಷರಗಳ ಕೋಡ್ (ಉದಾಹರಣೆಗೆ SBIN0001234).",
+    "status": "TODO-REVIEW"
+  },
+  "s11_q_account": {
+    "text": "ಬ್ಯಾಂಕ್ ಖಾತೆ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ (ಕೊನೆಯ 4 ಅಂಕೆಗಳು ಮಾತ್ರ ಕಾಣಿಸುತ್ತವೆ)",
+    "status": "TODO-REVIEW"
+  },
+  "s11_help_account": {
+    "text": "ನಿಮ್ಮ ಪಾಸ್ ಬುಕ್ ನಲ್ಲಿರುವ 9 ರಿಂದ 18 ಅಂಕీల ಖಾತೆ ಸಂಖ್ಯೆ. ಪತ್ರದಲ್ಲಿ ಇದನ್ನು ಮುಚ್ಚಲಾಗುತ್ತದೆ.",
+    "status": "TODO-REVIEW"
+  },
+  "s11_bank_never_saved_note": {
+    "text": "ಬ್ಯಾಂಕ್ ವಿವರಗಳನ್ನು ಸರ್ವರ್ ನಲ್ಲಿ ಎಲ್ಲಿಯೂ ಉಳಿಸಲಾಗುವುದಿಲ್ಲ.",
+    "status": "TODO-REVIEW"
+  },
+  "s11_q_pincode": {
+    "text": "6 ಅಂಕಿಯ PIN ಕೋಡ್ ನಮೂದಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s11_help_pincode": {
+    "text": "ನಿಮ್ಮ ಹಳ್ಳಿ ಅಥವಾ ಊರಿನ 6 ಅಂಕಿಯ ಅಂಚೆ PIN ಕೋಡ್.",
+    "status": "TODO-REVIEW"
+  },
+  "s11_q_income": {
+    "text": "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯವನ್ನು ನಮೂದಿಸಿ (ರೂಪಾಯಿಗಳಲ್ಲಿ)",
+    "status": "TODO-REVIEW"
+  },
+  "s11_help_income": {
+    "text": "ಅಂದಾಜು ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯವನ್ನು ಸಂಖ್ಯೆಗಳಲ್ಲಿ ಬರೆಯಿರಿ, ಉದಾಹರಣೆಗೆ 48000.",
+    "status": "TODO-REVIEW"
+  },
+  "s11_review_title": {
+    "text": "ನಿಮ್ಮ ಎಲ್ಲಾ ಉತ್ತರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s11_edit_btn": {
+    "text": "ಬದಲಾಯಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s11_confirm_checkbox": {
+    "text": "ನಾನು ಎಲ್ಲವನ್ನೂ ಪರಿಶೀಲಿಸಿದ್ದೇನೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s11_confirm_required": {
+    "text": "ಪತ್ರವನ್ನು ಸಿದ್ಧಪಡಿಸುವ ಮೊದಲು ದಯವಿಟ್ಟು ಮೇಲಿನ ದೃಢೀಕರಣ বাক্সে ಟಿಕ್ ಮಾಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s11_make_sheet_btn": {
+    "text": "ಸಿದ್ಧ ಪತ್ರವನ್ನು ತಯಾರಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s11_never_submit_note": {
+    "text": "ನಾವು ನಿಮ್ಮ ಫಾರ್ಮ್ ಅನ್ನು ಸಲ್ಲಿಸುವುದಿಲ್ಲ. ಈ ಪತ್ರವು ನಿಮ್ಮ ತಯಾರಿಗಾಗಿ ಮಾತ್ರ.",
+    "status": "TODO-REVIEW"
+  },
+  "s12_title": {
+    "text": "ಸಂದೇಶವನ್ನು ಪರಿಶೀಲಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s12_otp_reminder": {
+    "text": "ಜ್ಞಾಪನೆ: ನಿಮ್ಮ OTP, PIN ಅಥವಾ ಪಾಸ್ ವರ್ಡ್ ಅನ್ನು ಯಾರಿಗೂ ಎಂದಿಗೂ ಹೇಳಬೇಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s12_input_label": {
+    "text": "ಸಂದೇಶವನ್ನು ಇಲ್ಲಿ ಹಾಕಿ ಅಥವಾ ಹೇಳಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s12_input_placeholder": {
+    "text": "ಸಂದೇಹಸ್ಪದ SMS ಅಥವಾ WhatsApp ಸಂದೇಶವನ್ನು ಇಲ್ಲಿ ಹಾಕಿ...",
+    "status": "TODO-REVIEW"
+  },
+  "s12_dictate_btn": {
+    "text": "ಸಂದೇಶವನ್ನು ಮಾತನಾಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s12_screenshot_btn": {
+    "text": "ಸ್ಕ್ರೀನ್ ಶಾಟ್ ಅಪ್ ಲೋಡ್ ಮಾಡಿ (ಐಚ್ಛಿಕ)",
+    "status": "TODO-REVIEW"
+  },
+  "s12_check_btn": {
+    "text": "ಸಂದೇಶವನ್ನು ಪರಿಶೀಲಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s12_res_safe": {
+    "text": "ಸುರಕ್ಷಿತವಾಗಿ ಕಾಣಿಸುತ್ತಿದೆ (ಯಾವ ಪರಿಶೀಲನೆಯೂ 100% ಪರಿಪೂರ್ಣವಾಗಿರುವುದಿಲ್ಲ)",
+    "status": "TODO-REVIEW"
+  },
+  "s12_res_caution": {
+    "text": "ಎಚ್ಚರಿಕೆ - ಎಚ್ಚರಿಕೆಯ ಚಿಹ್ನೆಗಳು ಕಂಡುಬಂದಿವೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s12_res_scam": {
+    "text": "ಎಚ್ಚರಿಕೆಯ ಚಿಹ್ನೆಗಳು ಕಂಡುಬಂದಿವೆ (ಮೋಸವಿರಬಹುದು)",
+    "status": "TODO-REVIEW"
+  },
+  "s12_reasons_heading": {
+    "text": "ಎಚ್ಚರಿಕೆಯ ಚಿಹ್ನೆಗಳು / ಕಾರಣಗಳು:",
+    "status": "TODO-REVIEW"
+  },
+  "s12_advice_heading": {
+    "text": "ಮುಂದಿನ ಸುರಕ್ಷಿತ ಕ್ರಮಗಳು:",
+    "status": "TODO-REVIEW"
+  },
+  "s12_warning_note": {
+    "text": "ಇವು ಜಾಗೃತಿಗಾಗಿ ಎಚ್ಚರಿಕೆಯ ಚಿಹ್ನೆಗಳಾಗಿವೆ, ಕಾನೂನು ತೀರ್ಪಲ್ಲ.",
+    "status": "TODO-REVIEW"
+  },
+  "fraud_reason_asks_for_otp_or_pin": {
+    "text": "OTP, PIN ಅಥವಾ ಪಾಸ್ ವರ್ಡ್ ಕೇಳುತ್ತದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "fraud_reason_urgency_or_threat": {
+    "text": "ತುರ್ತು ಪರಿಸ್ಥಿತಿ ಸೃಷ್ಟಿಸುತ್ತದೆ ಅಥವಾ ಖಾತೆ ಬಂದ್ ಮಾಡುವುದಾಗಿ ಬೆದರಿಕೆ ಹಾಕುತ್ತದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "fraud_reason_prize_or_reward": {
+    "text": "ಸುಳ್ಳು ಲಾटरी, ಬಹುಮಾನ ಅಥವಾ ಹಣ ಸಿಕ್ಕಿದೆ ಎನ್ನುತ್ತದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "fraud_reason_advance_payment": {
+    "text": "ಮುಂದೆ ಹಣ ಅಥವಾ ಶುಲ್ಕ ನೀಡುವಂತೆ ಕೇಳುತ್ತದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "fraud_reason_shortened_link": {
+    "text": "ಸಣ್ಣದಾಗಿರುವ ಅಥವಾ ಮರೆಮಾಚಿದ ಲಿಂಕ್ ಅನ್ನು ಹೊಂದಿದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "fraud_reason_unofficial_or_lookalike_domain": {
+    "text": "ಲಿಂಕ್ ಅಧಿಕೃತ ಸರ್ಕಾರಿ (.gov.in/.nic.in) ಅಥವಾ ಬ್ಯಾಂಕ್ ವೆಬ್ ಸೈಟ್ ಅಲ್ಲ",
+    "status": "TODO-REVIEW"
+  },
+  "fraud_reason_suspicious_link_prompt": {
+    "text": "ಯಾವುದಾದರೂ ಬ್ಯಾಂಕ್ ಅಥವಾ ಯೋಜನೆ ಹೆಸರಿನಲ್ಲಿ ಲಿಂಕ್ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಲು ಪ್ರಚೋದಿಸುತ್ತದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "fraud_reason_no_otp_or_pin_requested": {
+    "text": "ಯಾವುದೇ OTP ಅಥವಾ PIN ಕೇಳಿಲ್ಲ",
+    "status": "TODO-REVIEW"
+  },
+  "fraud_reason_no_suspicious_link_detected": {
+    "text": "ಯಾವುದೇ ಸಂದೇಹಸ್ಪದ ಲಿಂಕ್ ಪತ್ತೆಯಾಗಿಲ್ಲ",
+    "status": "TODO-REVIEW"
+  },
+  "fraud_reason_warning_signs_detected": {
+    "text": "ಪರಿಶೀಲನೆ ಅಗತ್ಯವಿರುವ ಎಚ್ಚರಿಕೆಯ ಚಿಹ್ನೆಗಳು ಕಂಡುಬಂದಿವೆ",
+    "status": "TODO-REVIEW"
+  },
+  "fraud_reason_verify_via_official_channel": {
+    "text": "Confirm only via official number or office",
+    "status": "TODO-REVIEW"
+  },
+  "fraud_advice_do_not_click": {
+    "text": "ಯಾವುದೇ ಸಂದೇಹಸ್ಪದ ಲಿಂಕ್ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಬೇಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "fraud_advice_never_share_otp": {
+    "text": "OTP, PIN ಅಥವಾ ಬ್ಯಾಂಕ್ ವಿವರಗಳನ್ನು ಯಾರಿಗೂ ಎಂದಿಗೂ ಹೇಳಬೇಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "fraud_advice_call_1930": {
+    "text": "ಮೋಸ ನಡೆದಿದೆ ಎಂದು ಅನುಮಾನ ಬಂದರೆ ತಕ್ಷಣ 1930 ಗೆ ಕರೆ ಮಾಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "fraud_advice_verify_official_channel": {
+    "text": "ಅಧಿಕೃತ ವೆಬ್ ಸೈಟ್ ಅಥವಾ ಹತ್ತಿರದ CSC ಯಲ್ಲಿ ನೇರವಾಗಿ ಪರಿಶೀಲಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s13_title": {
+    "text": "ವೆಬ್ ಸೈಟ್ ಮಾರ್ಗದರ್ಶಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s13_pick_task": {
+    "text": "ನಿಮಗೆ ಯಾವ ಸೇವೆಗೆ ಹಂತಗಳು ಬೇಕು?",
+    "status": "TODO-REVIEW"
+  },
+  "s13_task_pension": {
+    "text": "ಪಿಂಚಣಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s13_task_ration": {
+    "text": "ಪಡಿತರ ಚೀಟಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s13_task_health": {
+    "text": "ಆರೋಗ್ಯ ಕಾರ್ಡ್",
+    "status": "TODO-REVIEW"
+  },
+  "s13_task_bank": {
+    "text": "ಬ್ಯಾಂಕ್ ಖಾತೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s13_step_mode_all": {
+    "text": "ಎಲ್ಲಾ ಹಂತಗಳನ್ನು ತೋರಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s13_step_mode_one": {
+    "text": "ಒಂದೊಂದೇ ಹಂತ",
+    "status": "TODO-REVIEW"
+  },
+  "s13_next_step_btn": {
+    "text": "ಮುಂದಿನ ಹಂತ",
+    "status": "TODO-REVIEW"
+  },
+  "s13_official_url_label": {
+    "text": "ಅಧಿಕೃತ ವೆಬ್ ಸೈಟ್ ವಿಳಾಸ:",
+    "status": "TODO-REVIEW"
+  },
+  "s13_copy_url_btn": {
+    "text": "ಲಿಂಕ್ ಕಾಪಿ ಮಾಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s13_copied_msg": {
+    "text": "ಲಿಂಕ್ ಕಾಪಿ ಮಾಡಲಾಗಿದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "s13_open_portal_btn": {
+    "text": "ಅಧಿಕೃತ ವೆಬ್ ಸೈಟ್ ತೆರೆಯಿರಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s13_domain_ok": {
+    "text": "ವೆಬ್ ಸೈಟ್ ಪರಿಶೀಲಿಸಿದ ಅಧಿಕೃತ ಪಟ್ಟಿಯಲ್ಲಿದೆ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_domain_warn_title": {
+    "text": "ಎಚ್ಚರಿಕೆ: ವೆಬ್ ಸೈಟ್ ಅಧಿಕೃತ ಪಟ್ಟಿಯಲ್ಲಿ ಇಲ್ಲ",
+    "status": "TODO-REVIEW"
+  },
+  "s13_domain_warn_body": {
+    "text": "ಈ ವೆಬ್ ಸೈಟ್ ಪರಿಶೀಲಿಸಿದ .gov.in / .nic.in ಪಟ್ಟಿಯಲ್ಲಿಲ್ಲ. ತೆರೆಯುವ ಮೊದಲು ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_change_note": {
+    "text": "ವೆಬ್ ಸೈಟ್ ಗಳು ಬದಲಾಗಬಹುದು. ನಿಮಗೆ ತೊಂದರೆಯಾದರೆ ಸಹಾಯ ಕೇಳಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_pension_step_1": {
+    "text": "ನಿಮ್ಮ ಗುರುತಿನ ಚೀಟಿ, ವಯಸ್ಸಿನ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರದ ಪ್ರತಿಗಳನ್ನು ಸಿದ್ಧವಾಗಿಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_pension_step_2": {
+    "text": "ಅಧಿಕೃತ ಪಿಂಚಣಿ ವೆಬ್ ಸೈಟ್ ಗೆ ಭೇಟಿ ನೀಡಿ ಅಥವಾ ಹತ್ತಿರದ ಪಂಚಾಯತ್ / CSC ಗೆ ಹೋಗಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_pension_step_3": {
+    "text": "ಅರ್ಜಿ ಫಾರ್ಮ್ ಭರ್ತಿ ಮಾಡಿ, ಕಾಗದಗಳನ್ನು ಸಲ್ಲಿಸಿ ಮತ್ತು ರಸೀದಿ ಪಡೆದುಕೊಳ್ಳಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_pension_step_4": {
+    "text": "ರಸೀದಿಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡಿ ಮತ್ತು ತೊಂದರೆಯಾದರೆ CSC ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಕೇಳಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_ration_step_1": {
+    "text": "ಕುಟುಂಬದ ಸದಸ್ಯರ ಆಧಾರ್ ಮತ್ತು ವಿಳಾಸದ ದಾಖಲೆಗಳನ್ನು ಸಿದ್ಧವಾಗಿಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_ration_step_2": {
+    "text": "ಅಧಿಕೃತ ರಾಜ್ಯ ಆಹಾರ ವೆಬ್ ಸೈಟ್ ತೆರೆಯಿರಿ ಅಥವಾ CSC ಗೆ ಭೇಟಿ ನೀಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_ration_step_3": {
+    "text": "ಹೊಸ ಕಾರ್ಡ್ ಅಥವಾ ಸದಸ್ಯರ ಸೇರ್ಪಡೆ ಅರ್ಜಿಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_ration_step_4": {
+    "text": "ಸ್ವೀಕೃತಿ ರಸೀದಿಯನ್ನು ಉಳಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_health_step_1": {
+    "text": "ನಿಮ್ಮ ಪಡಿತರ ಚೀಟಿ ಅಥವಾ ಕುಟುಂಬದ ಗುರುತಿನ ಚೀಟಿಯನ್ನು ಸಿದ್ಧವಾಗಿಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_health_step_2": {
+    "text": "ಅಧಿಕೃತ ಆಯುಷ್ಮಾನ್ ಭಾರತ್ ವೆಬ್ ಸೈಟ್ ತೆರೆಯಿರಿ ಅಥವಾ CSC ಗೆ ಭೇಟಿ ನೀಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_health_step_3": {
+    "text": "ಅರ್ಹತಾ ಪಟ್ಟಿಯನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತು e-KYC ಪೂರ್ಣಗೊಳಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_health_step_4": {
+    "text": "ಸಹಾಯಕ್ಕಾಗಿ 14555 ಗೆ ಕರೆ ಮಾಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_bank_step_1": {
+    "text": "ನಿಮ್ಮ ಗುರುತಿನ ಚೀಟಿ, ವಿಳಾಸದ ದಾಖಲೆ ಮತ್ತು ಎರಡು ಪಾಸ್ ಪೋರ್ಟ್ ಭಾವಚಿತ್ರಗಳನ್ನು ತೆಗೆದುಕೊಂಡು ಹೋಗಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_bank_step_2": {
+    "text": "ನಿಮ್ಮ ಹತ್ತಿರದ ಬ್ಯಾಂಕ್ ಶಾಖೆಗೆ ಅಥವಾ ಬ್ಯಾಂಕ್ ಮಿತ್ರ (BC) ಬಳಿಗೆ ಹೋಗಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_bank_step_3": {
+    "text": "ಖಾತೆ ತೆರೆಯುವ ಫಾರ್ಮ್ ಭರ್ತಿ ಮಾಡಿ ಮತ್ತು ನಿಮ್ಮ ರಸೀದಿ ಪಡೆದುಕೊಳ್ಳಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s13_bank_step_4": {
+    "text": "ನಿಮ್ಮ ATM PIN ಅಥವಾ OTP ಅನ್ನು ಯಾರಿಗೂ ಎಂದಿಗೂ ಹೇಳಬೇಡಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "s14_title": {
+    "text": "ಸಿದ್ಧ ಪತ್ರ",
+    "status": "TODO-REVIEW"
+  },
+  "s14_details_heading": {
+    "text": "ಸಿದ್ಧಪಡಿಸಿದ ವಿವರಗಳು (ಪ್ರಮುಖ ಸಂಖ್ಯೆಗಳನ್ನು ಮುಚ್ಚಲಾಗಿದೆ)",
+    "status": "TODO-REVIEW"
+  },
+  "s14_checklist_heading": {
+    "text": "ತೆಗೆದುಕೊಂಡು ಹೋಗಬೇಕಾದ ದಾಖಲೆಗಳು",
+    "status": "TODO-REVIEW"
+  },
+  "s14_where_heading": {
+    "text": "ಎಲ್ಲಿಗೆ ಹೋಗಬೇಕು",
+    "status": "TODO-REVIEW"
+  },
+  "s14_counter_heading": {
+    "text": "ಕೌಂಟರ್ ನಲ್ಲಿ ಏನು ಹೇಳಬೇಕು",
+    "status": "TODO-REVIEW"
+  },
+  "s14_counter_line_1": {
+    "text": "“ನಮಸ್ತೆ, ನಾನು ನನ್ನ ಪಿಂಚಣಿ ಅರ್ಜಿ ಕಾಗದಗಳು ಮತ್ತು ವಿವರಗಳನ್ನು ಸಲ್ಲಿಸಬೇಕು.”",
+    "status": "TODO-REVIEW"
+  },
+  "s14_counter_line_2": {
+    "text": "“ದಯವಿಟ್ಟು ನನಗೆ ರಸೀದಿ ಸಂಖ್ಯೆ ಕೊಡಿ ಇದರಿಂದ ನಾನು ಪರಿಶೀಲಿಸಬಹುದು.”",
+    "status": "TODO-REVIEW"
+  },
+  "s14_doc_1": {
+    "text": "ಗುರುತಿನ ಚೀಟಿ (ಆಧಾರ್ ಜೆರಾಕ್ಸ್)",
+    "status": "TODO-REVIEW"
+  },
+  "s14_doc_2": {
+    "text": "ವಯಸ್ಸಿನ ಪ್ರಮಾಣಪತ್ರ",
+    "status": "TODO-REVIEW"
+  },
+  "s14_doc_3": {
+    "text": "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+    "status": "TODO-REVIEW"
+  },
+  "s14_doc_4": {
+    "text": "ಬ್ಯಾಂಕ್ ಪಾಸ್ ಬುಕ್ ಮೊದಲ ಪುಟದ ಪ್ರತಿ",
+    "status": "TODO-REVIEW"
+  },
+  "s14_print_btn": {
+    "text": "ಪ್ರಿಂಟ್ ಮಾಡಿ / PDF ಉಳಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "a11y_skip_to_content": {
+    "text": "ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ಹೋಗಿ",
+    "status": "TODO-REVIEW"
+  },
+  "a11y_high_contrast": {
+    "text": "ಹೆಚ್ಚಿನ ಸ್ಪಷ್ಟತೆಯ ಮೋಡ್",
+    "status": "TODO-REVIEW"
+  },
+  "a11y_high_contrast_on": {
+    "text": "ಹೆಚ್ಚಿನ ಸ್ಪಷ್ಟತೆ ಆನ್ ಆಗಿದೆ",
+    "status": "TODO-REVIEW"
+  },
+  "pwa_install_title": {
+    "text": "ಆಪ್ ಇನ್ ಸ್ಟಾಲ್ ಮಾಡಿ",
+    "status": "TODO-REVIEW"
+  },
+  "pwa_install_desc": {
+    "text": "ಸುಲಭವಾಗಿ ಮತ್ತು ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆಯೂ ಬಳಸಲು ಸಹಾಯಕ ಆಪ್ ಅನ್ನು ನಿಮ್ಮ ಮೊಬೈಲ್ ಪರದೆಗೆ ಸೇರಿಸಿ.",
+    "status": "TODO-REVIEW"
+  },
+  "pwa_install_btn": {
+    "text": "ಮೊಬೈಲ್ ಪರದೆಗೆ ಸೇರಿಸಿ",
+    "status": "TODO-REVIEW"
+  },
+  "lang_name_ta": {
+    "text": "தமிழ் (Tamil)",
+    "status": "TODO-REVIEW"
+  },
+  "lang_name_kn": {
+    "text": "ಕನ್ನಡ (Kannada)",
+    "status": "TODO-REVIEW"
+  },
+  "lang_name_bn": {
+    "text": "বাংলা (Bengali)",
+    "status": "TODO-REVIEW"
+  },
+  "lang_name_mr": {
+    "text": "मराठी (Marathi)",
+    "status": "TODO-REVIEW"
+  },
+  "lang_name_te": {
+    "text": "తెలుగు (Telugu)",
+    "status": "TODO-REVIEW"
+  },
+  "lang_name_gu": {
+    "text": "ગુજરાતી (Gujarati)",
+    "status": "TODO-REVIEW"
+  },
+  "lang_name_ml": {
+    "text": "മലയാളം (Malayalam)",
+    "status": "TODO-REVIEW"
+  },
+  "lang_name_or": {
+    "text": "ଓଡ଼ିଆ (Odia)",
+    "status": "TODO-REVIEW"
+  },
+  "lang_name_pa": {
+    "text": "ਪੰਜਾਬੀ (Punjabi)",
+    "status": "TODO-REVIEW"
+  },
+  "s09_state_tn": {
+    "text": "ತಮಿಳುನಾಡು",
+    "status": "TODO-REVIEW"
+  },
+  "s09_state_ka": {
+    "text": "ಕರ್ನಾಟಕ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_state_wb": {
+    "text": "ಪಶ್ಚಿಮ ಬಂಗಾಳ",
+    "status": "TODO-REVIEW"
+  },
+  "s09_state_mh": {
+    "text": "ಮಹಾರಾಷ್ಟ್ರ",
+    "status": "TODO-REVIEW"
+  }
+}

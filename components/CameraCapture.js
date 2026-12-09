@@ -180,8 +180,8 @@ export default function CameraCapture({
 
         {/* Framing rectangle visual guide */}
         {!processed && !liveCameraOpen ? (
-          <div className="flex min-h-[10rem] items-center justify-center rounded-card border-4 border-dashed border-primary bg-primary-light/50 p-4 text-center">
-            <Camera className="h-14 w-14 text-primary-dark" strokeWidth={1.8} aria-hidden="true" />
+          <div className="flex min-h-[10rem] items-center justify-center rounded-card border-4 border-dashed border-primary bg-primary-light/60 p-4 text-center">
+            <Camera className="h-14 w-14 text-primary-dark" strokeWidth={2.5} aria-hidden="true" />
           </div>
         ) : null}
       </section>

@@ -162,7 +162,7 @@ export default function FraudCheckPage() {
             value={messageText}
             onChange={(e) => setMessageText(e.target.value)}
             placeholder={t("s12_input_placeholder")}
-            className="w-full rounded-card border-2 border-border bg-canvas p-3 text-[1.25rem] text-ink"
+            className="w-full rounded-tile border-2 border-border-strong bg-surface p-3.5 text-[1.25rem] leading-[2rem] text-ink"
           />
 
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -221,13 +221,13 @@ export default function FraudCheckPage() {
 
             {/* 2 to 4 reasons */}
             <div className="rounded-card border-2 border-border bg-surface p-4 shadow-card">
-              <h2 className="text-[1.25rem] font-bold text-ink safe-wrap">
+              <h2 className="font-heading text-[1.375rem] leading-[2.1875rem] font-bold text-ink safe-wrap">
                 {t("s12_reasons_heading")}
               </h2>
-              <ul className="mt-2 flex flex-col gap-2 text-[1.125rem] text-ink">
+              <ul className="mt-2 flex flex-col gap-2.5 text-[1.125rem] leading-[1.875rem] text-ink">
                 {(result.reasons || []).map((reason) => (
-                  <li key={reason} className="flex items-start gap-2 safe-wrap">
-                    <ShieldAlert className="mt-1 h-5 w-5 shrink-0 text-warning" aria-hidden="true" />
+                  <li key={reason} className="flex items-start gap-2.5 safe-wrap">
+                    <ShieldAlert className="mt-1 h-6 w-6 shrink-0 text-warning" strokeWidth={2.5} aria-hidden="true" />
                     <span>{t(`fraud_reason_${reason}`)}</span>
                   </li>
                 ))}
@@ -236,13 +236,13 @@ export default function FraudCheckPage() {
 
             {/* Safe next steps + one-tap 1930 */}
             <div className="rounded-card border-2 border-border bg-surface p-4 shadow-card">
-              <h2 className="text-[1.25rem] font-bold text-ink safe-wrap">
+              <h2 className="font-heading text-[1.375rem] leading-[2.1875rem] font-bold text-ink safe-wrap">
                 {t("s12_advice_heading")}
               </h2>
-              <ul className="mt-2 flex flex-col gap-2 text-[1.125rem] text-ink">
+              <ul className="mt-2 flex flex-col gap-2.5 text-[1.125rem] leading-[1.875rem] text-ink">
                 {(result.advice_keys || []).map((adv) => (
-                  <li key={adv} className="flex items-start gap-2 safe-wrap">
-                    <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-success" aria-hidden="true" />
+                  <li key={adv} className="flex items-start gap-2.5 safe-wrap">
+                    <CheckCircle2 className="mt-1 h-6 w-6 shrink-0 text-success" strokeWidth={2.5} aria-hidden="true" />
                     <span>{t(`fraud_advice_${adv}`)}</span>
                   </li>
                 ))}

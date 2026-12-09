@@ -41,7 +41,7 @@ export default function HelpPage() {
           <section aria-labelledby="helplines-heading" className="flex flex-col gap-3">
             <h2
               id="helplines-heading"
-              className="text-[1.5rem] leading-[2rem] font-bold text-ink safe-wrap"
+              className="font-heading text-[1.5rem] leading-[2.4375rem] font-bold text-ink safe-wrap"
             >
               {t("s16_helplines_heading")}
             </h2>
@@ -53,10 +53,10 @@ export default function HelpPage() {
               >
                 <div className="flex flex-wrap items-start justify-between gap-2">
                   <div className="min-w-0 flex-1">
-                    <h3 className="text-[1.375rem] leading-[1.875rem] font-bold text-ink safe-wrap">
+                    <h3 className="font-heading text-[1.375rem] leading-[2.1875rem] font-bold text-ink safe-wrap">
                       {t(line.titleKey)}
                     </h3>
-                    <p className="mt-1 text-[1.125rem] leading-[1.625rem] text-ink-muted safe-wrap">
+                    <p className="mt-1 text-[1.125rem] leading-[1.875rem] text-ink-muted safe-wrap">
                       {t(line.descKey)}
                     </p>
                   </div>
@@ -78,7 +78,7 @@ export default function HelpPage() {
           <section aria-labelledby="csc-heading" className="flex flex-col gap-3">
             <h2
               id="csc-heading"
-              className="text-[1.5rem] leading-[2rem] font-bold text-ink safe-wrap"
+              className="font-heading text-[1.5rem] leading-[2.4375rem] font-bold text-ink safe-wrap"
             >
               {t("s16_csc_heading")}
             </h2>
@@ -114,7 +114,7 @@ export default function HelpPage() {
           <section aria-labelledby="faq-heading" className="flex flex-col gap-3">
             <h2
               id="faq-heading"
-              className="text-[1.5rem] leading-[2rem] font-bold text-ink safe-wrap"
+              className="font-heading text-[1.5rem] leading-[2.4375rem] font-bold text-ink safe-wrap"
             >
               {t("s16_faq_heading")}
             </h2>

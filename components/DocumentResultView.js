@@ -101,8 +101,8 @@ export default function DocumentResultView({
       {/* Editable Extracted Fields (FR-035) */}
       <section className="flex flex-col gap-3 rounded-card border-2 border-border bg-surface p-4 shadow-card">
         <div className="flex items-center gap-2">
-          <Edit3 className="h-6 w-6 shrink-0 text-primary-dark" aria-hidden="true" />
-          <h2 className="text-[1.375rem] font-bold text-ink safe-wrap">
+          <Edit3 className="h-6 w-6 shrink-0 text-primary-dark" strokeWidth={2.5} aria-hidden="true" />
+          <h2 className="font-heading text-[1.375rem] leading-[2.1875rem] font-bold text-ink safe-wrap">
             {t("s08_fields_heading")}
           </h2>
         </div>
@@ -121,7 +121,7 @@ export default function DocumentResultView({
                 type="text"
                 value={fields[key] || ""}
                 onChange={(e) => handleFieldChange(key, e.target.value)}
-                className="min-h-[4rem] w-full rounded-card border-2 border-border bg-canvas px-3 py-2 text-[1.25rem] text-ink"
+                className="min-h-[4rem] w-full rounded-tile border-2 border-border-strong bg-surface px-3.5 py-2 text-[1.25rem] text-ink"
               />
             </div>
           ))}

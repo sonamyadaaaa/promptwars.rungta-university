@@ -18,6 +18,7 @@ import SpeakButton from "@/components/SpeakButton";
 import StatusCard from "@/components/StatusCard";
 import Tile from "@/components/Tile";
 import ScreenStates from "@/components/ScreenStates";
+import { DhokraDivider } from "@/components/CraftMotifs";
 
 const MIC_STATES = ["idle", "listening", "processing", "error"];
 
@@ -75,16 +76,17 @@ export default function HomePage() {
       : "s04_mic_hint_idle";
 
   const tiles = [
-    { href: "/scan", icon: Camera, label: t("tile_scan") },
-    { href: "/schemes", icon: Gift, label: t("tile_schemes") },
-    { href: "/form-help", icon: FileEdit, label: t("tile_form") },
-    { href: "/fraud-check", icon: ShieldAlert, label: t("tile_scam") },
-    { href: "/portal-guide", icon: Compass, label: t("tile_guide") },
+    { href: "/scan", icon: Camera, label: t("tile_scan"), tone: "paddy" },
+    { href: "/schemes", icon: Gift, label: t("tile_schemes"), tone: "haldi" },
+    { href: "/form-help", icon: FileEdit, label: t("tile_form"), tone: "paddy" },
+    { href: "/fraud-check", icon: ShieldAlert, label: t("tile_scam"), tone: "sindoor" },
+    { href: "/portal-guide", icon: Compass, label: t("tile_guide"), tone: "paddy" },
     {
       href: "/papers",
       icon: FolderOpen,
       label: t("tile_papers"),
       badge: guestMode ? t("tile_guest_badge") : "",
+      tone: "haldi",
     },
   ];
 
@@ -109,8 +111,8 @@ export default function HomePage() {
           ) : null}
 
           {/* Greeting + SpeakButton */}
-          <section className="flex flex-col gap-3 rounded-card border-2 border-border bg-surface p-4 shadow-card sm:flex-row sm:items-center sm:justify-between">
-            <h2 className="text-[1.5rem] leading-[2rem] font-bold text-ink safe-wrap">
+          <section className="flex flex-col gap-3 rounded-card border-2 border-border border-l-[6px] border-l-accent bg-surface p-4 shadow-card sm:flex-row sm:items-center sm:justify-between">
+            <h2 className="font-heading text-[1.625rem] leading-[2.5rem] font-bold text-ink safe-wrap">
               {t("s04_greeting")}
             </h2>
             <div className="shrink-0">
@@ -118,10 +120,10 @@ export default function HomePage() {
             </div>
           </section>
 
-          {/* Hero 120px MicButton */}
+          {/* Hero 128px Tactile MicButton in calm focal stage */}
           <section
             aria-label={t("s04_mic_label")}
-            className="flex flex-col items-center gap-3 rounded-card border-2 border-border bg-surface p-5 text-center shadow-card"
+            className="flex flex-col items-center gap-4 rounded-card border-2 border-primary/20 bg-surface px-5 py-7 text-center shadow-card"
           >
             <MicButton
               size="hero"
@@ -131,20 +133,22 @@ export default function HomePage() {
             />
             <p
               aria-live="polite"
-              className="text-[1.25rem] leading-[1.875rem] font-semibold text-ink safe-wrap"
+              className="text-[1.25rem] leading-[2.0625rem] font-semibold text-ink safe-wrap"
             >
               {t(micHintKey)}
             </p>
-            <p className="text-[1rem] leading-[1.5rem] text-ink-muted safe-wrap">
+            <p className="text-[1rem] leading-[1.625rem] text-ink-muted safe-wrap">
               {t("s04_mic_cycle_note")}
             </p>
           </section>
+
+          <DhokraDivider />
 
           {/* 2x3 Tile Grid (3x2 on >=768px) */}
           <section aria-labelledby="home-tiles-heading">
             <h2
               id="home-tiles-heading"
-              className="mb-3 text-[1.5rem] leading-[2rem] font-bold text-ink safe-wrap"
+              className="mb-3 font-heading text-[1.5rem] leading-[2.4375rem] font-bold text-ink safe-wrap"
             >
               {t("s04_tiles_heading")}
             </h2>
@@ -156,6 +160,7 @@ export default function HomePage() {
                   icon={tile.icon}
                   label={tile.label}
                   badge={tile.badge}
+                  tone={tile.tone}
                 />
               ))}
             </div>

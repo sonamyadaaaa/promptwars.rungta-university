@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Gauge, ThumbsUp, ThumbsDown, Sparkles, ArrowRight } from "lucide-react";
+import { Gauge, ThumbsUp, ThumbsDown, Sparkles } from "lucide-react";
 import { useTranslation } from "@/lib/i18n";
 import SpeakButton from "./SpeakButton";
 
@@ -17,9 +17,9 @@ const ACTION_ROUTES = {
 /**
  * ChatBubble
  * Doc 01 S05 & §7, FR-014, FR-023, FR-024, FR-026:
- * - User bubble: right-aligned, primary-light, 22px text
- * - Sahayak bubble: left-aligned, white surface + border, 22px text, SpeakButton, slow toggle,
- *   "Made by AI" badge, optional suggested actions, and Chhattisgarhi feedback buttons.
+ * - User bubble: right-aligned, Paddy Mist, 22px text
+ * - Sahayak bubble: left-aligned, white surface + crisp border, SpeakButton, slow toggle,
+ *   Made by AI badge, action buttons (no -> arrows), and feedback buttons.
  */
 export default function ChatBubble({
   role = "assistant",
@@ -37,20 +37,20 @@ export default function ChatBubble({
   return (
     <div className={`flex w-full ${isUser ? "justify-end" : "justify-start"}`}>
       <article
-        className={`max-w-[85%] rounded-card border-2 p-4 shadow-card safe-wrap ${
+        className={`max-w-[88%] rounded-card border-2 p-4 shadow-card safe-wrap ${
           isUser
             ? "border-primary bg-primary-light text-ink"
             : "border-border bg-surface text-ink"
         }`}
       >
         {!isUser && madeByAi ? (
-          <div className="mb-2 inline-flex items-center gap-1.5 rounded-pill border border-border bg-canvas px-3 py-0.5 text-[0.875rem] font-semibold text-ink-muted">
-            <Sparkles className="h-4 w-4 shrink-0" aria-hidden="true" />
+          <div className="mb-2 inline-flex items-center gap-1.5 rounded-pill border border-border bg-canvas px-3 py-0.5 text-[0.95rem] font-semibold text-ink-muted">
+            <Sparkles className="h-4 w-4 shrink-0" strokeWidth={2.5} aria-hidden="true" />
             <span>{t("s05_made_by_ai")}</span>
           </div>
         ) : null}
 
-        <p className="text-[1.375rem] leading-[2rem] font-medium text-ink safe-wrap">
+        <p className="text-[1.375rem] leading-[2.1875rem] font-medium text-ink safe-wrap">
           {text}
         </p>
 
@@ -62,13 +62,13 @@ export default function ChatBubble({
               type="button"
               onClick={() => setSlow((prev) => !prev)}
               aria-pressed={slow}
-              className={`sahayak-pressable inline-flex min-h-[3.5rem] items-center gap-1.5 rounded-pill border-2 px-3 py-2 text-[1rem] font-semibold ${
+              className={`sahayak-pressable inline-flex min-h-[3.5rem] items-center gap-1.5 rounded-pill border-2 px-3.5 py-2 text-[1rem] font-semibold ${
                 slow
                   ? "border-primary bg-primary text-white"
-                  : "border-border bg-surface text-ink hover:bg-canvas"
+                  : "border-border-strong bg-surface text-ink hover:bg-canvas"
               }`}
             >
-              <Gauge className="h-5 w-5 shrink-0" strokeWidth={2} aria-hidden="true" />
+              <Gauge className="h-5 w-5 shrink-0" strokeWidth={2.5} aria-hidden="true" />
               <span>{t("s05_slow_toggle")}</span>
             </button>
           </div>
@@ -83,10 +83,9 @@ export default function ChatBubble({
                 <Link
                   key={actionKey}
                   href={target.href}
-                  className="sahayak-pressable inline-flex min-h-[3.5rem] items-center gap-1.5 rounded-button border-2 border-primary bg-primary-light px-4 py-2 text-[1.125rem] font-semibold text-primary-dark hover:bg-primary hover:text-white"
+                  className="sahayak-pressable inline-flex min-h-[3.5rem] items-center rounded-button border-2 border-primary bg-primary-light px-4 py-2 text-[1.125rem] font-semibold text-primary-dark hover:bg-primary hover:text-white"
                 >
                   <span>{t(target.labelKey)}</span>
-                  <ArrowRight className="h-5 w-5 shrink-0" aria-hidden="true" />
                 </Link>
               );
             })}
@@ -106,10 +105,10 @@ export default function ChatBubble({
               className={`inline-flex min-h-[3.5rem] min-w-[3.5rem] items-center justify-center rounded-pill border-2 ${
                 vote === "up"
                   ? "border-success bg-success-bg text-success"
-                  : "border-border bg-surface text-ink"
+                  : "border-border-strong bg-surface text-ink"
               }`}
             >
-              <ThumbsUp className="h-5 w-5" aria-hidden="true" />
+              <ThumbsUp className="h-5 w-5" strokeWidth={2.5} aria-hidden="true" />
             </button>
             <button
               type="button"
@@ -118,11 +117,11 @@ export default function ChatBubble({
               onClick={() => setVote("down")}
               className={`inline-flex min-h-[3.5rem] min-w-[3.5rem] items-center justify-center rounded-pill border-2 ${
                 vote === "down"
-                  ? "border-warning bg-warning-bg text-warning"
-                  : "border-border bg-surface text-ink"
+                  ? "border-danger bg-danger-bg text-danger"
+                  : "border-border-strong bg-surface text-ink"
               }`}
             >
-              <ThumbsDown className="h-5 w-5" aria-hidden="true" />
+              <ThumbsDown className="h-5 w-5" strokeWidth={2.5} aria-hidden="true" />
             </button>
           </div>
         ) : null}

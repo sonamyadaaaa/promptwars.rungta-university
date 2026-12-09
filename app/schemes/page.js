@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
 import {
   ArrowLeft,
-  ArrowRight,
+  Check,
   HelpCircle,
   SkipForward,
   Tractor,
@@ -96,6 +96,10 @@ export default function SchemesPage() {
       title: t("s09_q_state"),
       options: [
         { value: "Chhattisgarh", label: t("s09_state_cg") },
+        { value: "Tamil Nadu", label: t("s09_state_tn") },
+        { value: "Karnataka", label: t("s09_state_ka") },
+        { value: "West Bengal", label: t("s09_state_wb") },
+        { value: "Maharashtra", label: t("s09_state_mh") },
         { value: "other_state", label: t("s09_state_other") },
       ],
     },
@@ -211,7 +215,7 @@ export default function SchemesPage() {
           {/* Question Card */}
           <section className="flex flex-col gap-4 rounded-card border-2 border-border bg-surface p-5 shadow-card">
             <div className="flex flex-wrap items-start justify-between gap-3">
-              <h2 className="flex-1 text-[1.75rem] leading-[2.25rem] font-bold text-ink safe-wrap">
+              <h2 className="flex-1 font-heading text-[1.75rem] leading-[2.8125rem] font-bold text-ink safe-wrap">
                 {currentQuestion.title}
               </h2>
               <SpeakButton size="sm" label={currentQuestion.title} text={currentQuestion.title} />
@@ -232,7 +236,7 @@ export default function SchemesPage() {
                 />
                 <BigButton
                   variant="primary"
-                  icon={ArrowRight}
+                  icon={Check}
                   onClick={() =>
                     handleChoice(
                       typeof profile.age === "number" ? profile.age : 60

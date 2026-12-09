@@ -63,36 +63,42 @@ describe("Screens S01, S02, S03, S16, S19 (Doc 01 & Rule 10)", () => {
     ).toBeInTheDocument();
   });
 
-  it("S16 Help renders tel: buttons for 1930, 112, 14555 from config/helplines.json", () => {
+  it("S16 Help renders tel: buttons for all verified helplines from config/helplines.json", () => {
     renderWithProviders(<HelpPage />);
     for (const line of helplinesConfig.helplines) {
       const callLink = screen.getByRole("link", {
         name: new RegExp(line.number),
       });
       expect(callLink).toHaveAttribute("href", line.tel);
+      expect(line.source_url).toMatch(/^https:\/\/.+\.(gov|nic)\.in/i);
     }
-    expect(helplinesConfig.helplines.map((h) => h.number)).toEqual([
-      "1930",
-      "112",
-      "14555",
-    ]);
+    const numbers = helplinesConfig.helplines.map((h) => h.number);
+    expect(numbers).toEqual(
+      expect.arrayContaining([
+        "1930",
+        "112",
+        "14555",
+        "14567",
+        "181",
+        "1800-111-555",
+        "1967",
+        "155261",
+        "1800-180-1551",
+        "1800-180-1111",
+        "1947",
+        "1800-233-1290",
+      ])
+    );
   });
 
-  it("S19 Offline displays no-internet status, helpline tel: buttons, and retry action", () => {
+  it("S19 Offline displays no-internet status, all helpline tel: buttons, and retry action", () => {
     renderWithProviders(<OfflinePage />);
     expect(screen.getByText("इंटरनेट नहीं है")).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: /1930/ })).toHaveAttribute(
-      "href",
-      "tel:1930"
-    );
-    expect(screen.getByRole("link", { name: /112/ })).toHaveAttribute(
-      "href",
-      "tel:112"
-    );
-    expect(screen.getByRole("link", { name: /14555/ })).toHaveAttribute(
-      "href",
-      "tel:14555"
-    );
+    for (const line of helplinesConfig.helplines) {
+      expect(
+        screen.getByRole("link", { name: new RegExp(line.number) })
+      ).toHaveAttribute("href", line.tel);
+    }
     expect(
       screen.getByRole("button", { name: "फिर से कोशिश करें" })
     ).toBeInTheDocument();

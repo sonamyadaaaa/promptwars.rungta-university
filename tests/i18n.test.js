@@ -4,6 +4,8 @@ import {
   hi,
   en,
   cg,
+  DICTIONARIES,
+  SUPPORTED_LANGUAGES,
   t,
   LanguageProvider,
   useTranslation,
@@ -11,28 +13,48 @@ import {
 } from "@/lib/i18n";
 
 describe("i18n dictionaries and t(key) helper (FR-001, FR-002, Rule 5)", () => {
-  it("hi, en, and cg share the exact same key set", () => {
+  it("all 12 supported Indian languages share the exact same key set", () => {
     const hiKeys = Object.keys(hi).sort();
-    const enKeys = Object.keys(en).sort();
-    const cgKeys = Object.keys(cg).sort();
+    expect(SUPPORTED_LANGUAGES).toEqual([
+      "hi",
+      "cg",
+      "en",
+      "ta",
+      "kn",
+      "bn",
+      "mr",
+      "te",
+      "gu",
+      "ml",
+      "or",
+      "pa",
+    ]);
 
-    expect(enKeys).toEqual(hiKeys);
-    expect(cgKeys).toEqual(hiKeys);
+    for (const code of SUPPORTED_LANGUAGES) {
+      const dict = DICTIONARIES[code];
+      expect(Object.keys(dict).sort()).toEqual(hiKeys);
+    }
   });
 
-  it("cg.json marks every entry as TODO-REVIEW with Hindi text", () => {
-    for (const key of Object.keys(cg)) {
-      const entry = cg[key];
-      expect(entry).toHaveProperty("status", "TODO-REVIEW");
-      expect(typeof entry.text).toBe("string");
-      expect(entry.text.length).toBeGreaterThan(0);
-      expect(t(key, "cg")).toBe(entry.text);
+  it("cg.json and regional language packs wrap entries with TODO-REVIEW", () => {
+    for (const code of SUPPORTED_LANGUAGES.filter(
+      (c) => c !== "hi" && c !== "en"
+    )) {
+      const dict = DICTIONARIES[code];
+      for (const key of Object.keys(dict)) {
+        const entry = dict[key];
+        expect(entry).toHaveProperty("status", "TODO-REVIEW");
+        expect(typeof entry.text).toBe("string");
+        expect(entry.text.length).toBeGreaterThan(0);
+        expect(t(key, code)).toBe(entry.text);
+      }
     }
   });
 
   it("defaults to Hindi and falls back cleanly on unknown keys", () => {
     expect(t("s01_greeting")).toBe(hi.s01_greeting);
     expect(t("s01_greeting", "en")).toBe(en.s01_greeting);
+    expect(t("s01_greeting", "cg")).toBe(cg.s01_greeting.text);
     expect(t("non_existent_key")).toBe("non_existent_key");
   });
 });
@@ -44,7 +66,9 @@ function LanguageProbe() {
       <span data-testid="lang">{lang}</span>
       <span data-testid="greeting">{translate("s01_greeting")}</span>
       <button onClick={() => setLanguage("en")}>to-en</button>
-      <button onClick={() => setLanguage("cg")}>to-cg</button>
+      <button onClick={() => setLanguage("ta")}>to-ta</button>
+      <button onClick={() => setLanguage("kn")}>to-kn</button>
+      <button onClick={() => setLanguage("bn")}>to-bn</button>
     </div>
   );
 }
@@ -68,5 +92,9 @@ describe("LanguageProvider persistence", () => {
     expect(screen.getByTestId("lang").textContent).toBe("en");
     expect(screen.getByTestId("greeting").textContent).toBe(en.s01_greeting);
     expect(window.localStorage.getItem(LANGUAGE_STORAGE_KEY)).toBe("en");
+
+    fireEvent.click(screen.getByText("to-ta"));
+    expect(screen.getByTestId("lang").textContent).toBe("ta");
+    expect(window.localStorage.getItem(LANGUAGE_STORAGE_KEY)).toBe("ta");
   });
 });

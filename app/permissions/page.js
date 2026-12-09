@@ -53,14 +53,14 @@ export default function PermissionsPrimerPage() {
       <ScreenStates status="ready">
         <div className="flex flex-col gap-5">
           <section className="flex flex-col items-center gap-4 rounded-card border-2 border-border bg-surface p-6 text-center shadow-card">
-            <div className="flex h-24 w-24 items-center justify-center rounded-pill border-4 border-primary bg-primary-light text-primary-dark">
-              <Mic className="h-12 w-12" strokeWidth={2} aria-hidden="true" />
+            <div className="flex h-24 w-24 items-center justify-center rounded-pill border-4 border-accent bg-primary text-white shadow-hero">
+              <Mic className="h-12 w-12" strokeWidth={2.5} aria-hidden="true" />
             </div>
 
-            <h2 className="text-[1.75rem] leading-[2.25rem] font-bold text-ink safe-wrap">
+            <h2 className="font-heading text-[1.75rem] leading-[2.8125rem] font-bold text-ink safe-wrap">
               {t("s03_heading")}
             </h2>
-            <p className="text-[1.25rem] leading-[1.875rem] text-ink-muted safe-wrap">
+            <p className="text-[1.25rem] leading-[2.0625rem] text-ink-muted safe-wrap">
               {t("s03_body")}
             </p>
             <SpeakButton label={t("s03_heading")} />

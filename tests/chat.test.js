@@ -73,6 +73,58 @@ describe("AI Wrapper lib/ai.js (Doc 04 §9, ERR-07, ERR-08)", () => {
     });
     expect(ok.suggested_actions).toEqual(["schemes"]);
   });
+
+  it("supports Google Gemini adapter when GEMINI_API_KEY is set", async () => {
+    const prevKey = process.env.GEMINI_API_KEY;
+    const prevFetch = globalThis.fetch;
+    process.env.GEMINI_API_KEY = "test-gemini-key";
+    globalThis.fetch = async (url, init) => {
+      expect(url).toContain("generativelanguage.googleapis.com");
+      expect(url).toContain("test-gemini-key");
+      const parsedBody = JSON.parse(init.body);
+      expect(parsedBody.contents[0].parts[0].text).toContain("pension");
+      return new Response(
+        JSON.stringify({
+          candidates: [
+            {
+              content: {
+                parts: [
+                  {
+                    text: JSON.stringify({
+                      answer_text: "वृद्धावस्था पेंशन की जाँच योजनाएँ पेज से करें।",
+                      confidence: "medium",
+                      grounded: true,
+                      suggested_actions: ["schemes"],
+                    }),
+                  },
+                ],
+              },
+            },
+          ],
+        }),
+        { status: 200, headers: { "content-type": "application/json" } }
+      );
+    };
+
+    try {
+      const res = await generateStructuredChatReply({
+        systemPrompt: "sys",
+        userPrompt: "Tell me about pension",
+        language: "hi",
+        providerName: "gemini",
+      });
+      expect(res.ok).toBe(true);
+      expect(res.data.grounded).toBe(true);
+      expect(res.data.suggested_actions).toEqual(["schemes"]);
+    } finally {
+      globalThis.fetch = prevFetch;
+      if (prevKey === undefined) {
+        delete process.env.GEMINI_API_KEY;
+      } else {
+        process.env.GEMINI_API_KEY = prevKey;
+      }
+    }
+  });
 });
 
 describe("POST /api/chat Grounding & Fallback (FR-020, FR-021, FR-024, FR-025)", () => {
@@ -81,7 +133,7 @@ describe("POST /api/chat Grounding & Fallback (FR-020, FR-021, FR-024, FR-025)",
   });
 
   it("says 'I don't know' with low confidence when no verified scheme matches", async () => {
-    const handler = withApiPipeline(createChatHandler(), {
+    const handler = withApiPipeline(createChatHandler({ schemesOverride: [] }), {
       route: "/api/chat",
       bodySchema: CHAT_BODY_SCHEMA,
     });

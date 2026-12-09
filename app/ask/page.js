@@ -354,7 +354,7 @@ export default function AskSahayakPage() {
               onChange={(e) => setInputText(e.target.value)}
               placeholder={t("s05_input_placeholder")}
               maxLength={2000}
-              className="min-h-[4rem] w-full rounded-card border-2 border-border bg-canvas px-4 py-2 text-[1.25rem] text-ink"
+              className="min-h-[4rem] w-full rounded-tile border-2 border-border-strong bg-surface px-4 py-2 text-[1.25rem] text-ink"
             />
             <BigButton
               type="submit"
@@ -382,7 +382,7 @@ export default function AskSahayakPage() {
             aria-pressed={showTyping}
             className="sahayak-pressable inline-flex min-h-[3.5rem] min-w-[3.5rem] flex-col items-center justify-center gap-1 rounded-button border-2 border-border bg-canvas px-3 py-2 text-[1rem] font-semibold text-ink hover:border-primary"
           >
-            <Keyboard className="h-6 w-6 shrink-0" aria-hidden="true" />
+            <Keyboard className="h-6 w-6 shrink-0" strokeWidth={2.5} aria-hidden="true" />
             <span className="safe-wrap">{t("s05_keyboard_toggle")}</span>
           </button>
 
@@ -399,7 +399,7 @@ export default function AskSahayakPage() {
             href="/scan"
             className="sahayak-pressable inline-flex min-h-[3.5rem] min-w-[3.5rem] flex-col items-center justify-center gap-1 rounded-button border-2 border-border bg-canvas px-3 py-2 text-[1rem] font-semibold text-ink hover:border-primary"
           >
-            <Camera className="h-6 w-6 shrink-0" aria-hidden="true" />
+            <Camera className="h-6 w-6 shrink-0" strokeWidth={2.5} aria-hidden="true" />
             <span className="safe-wrap">{t("s05_scan_shortcut")}</span>
           </Link>
         </section>

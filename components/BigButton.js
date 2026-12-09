@@ -6,9 +6,9 @@ import { Loader2 } from "lucide-react";
 /**
  * BigButton
  * Doc 01 §7, R-ACC-01:
- * - primary: >=72px (4.5rem) tall, full width on mobile, 16px radius, 22px (1.375rem) white text, icon at left
- * - secondary: >=56px (3.5rem) tall, 2px primary border, white surface
- * - danger: >=72px (4.5rem) tall, danger red
+ * - primary: >=72px (4.5rem) tall, 16px radius, Paddy Green with tactile bottom lip, 2.5px-stroke icon
+ * - secondary: >=56px (3.5rem) tall, crisp 2px Paddy Green border on surface
+ * - danger: >=72px (4.5rem) tall, Sindoor Crimson red
  */
 export default function BigButton({
   children,
@@ -27,26 +27,26 @@ export default function BigButton({
 }) {
   const variantClasses = {
     primary:
-      "min-h-[4.5rem] bg-primary text-white border-2 border-primary-dark hover:bg-primary-dark active:bg-primary-dark",
+      "min-h-[4.5rem] bg-primary text-white border-2 border-primary-dark border-b-4 hover:bg-primary-dark active:bg-primary-dark shadow-card",
     secondary:
       "min-h-[3.5rem] bg-surface text-primary-dark border-2 border-primary hover:bg-primary-light",
     danger:
-      "min-h-[4.5rem] bg-danger text-white border-2 border-danger hover:opacity-95",
+      "min-h-[4.5rem] bg-danger text-white border-2 border-danger border-b-4 hover:opacity-95 shadow-card",
   };
 
   const disabledClasses =
-    "min-h-[4.5rem] bg-border text-ink-muted border-2 border-border cursor-not-allowed";
+    "min-h-[4.5rem] bg-border text-ink border-2 border-border-strong cursor-not-allowed opacity-75";
 
-  const baseClasses = `sahayak-pressable safe-wrap w-full rounded-button px-5 py-3 inline-flex items-center justify-center gap-3 text-center text-[1.375rem] leading-[1.75rem] font-semibold shadow-card ${
+  const baseClasses = `sahayak-pressable safe-wrap w-full rounded-button px-5 py-3 inline-flex items-center justify-center gap-3 text-center text-[1.375rem] leading-[2rem] font-semibold ${
     disabled || loading ? disabledClasses : variantClasses[variant] || variantClasses.primary
   } ${className}`;
 
   const content = (
     <>
       {loading ? (
-        <Loader2 className="h-6 w-6 shrink-0 animate-spin" aria-hidden="true" />
+        <Loader2 className="h-7 w-7 shrink-0 animate-spin" strokeWidth={2.5} aria-hidden="true" />
       ) : Icon ? (
-        <Icon className="h-7 w-7 shrink-0" strokeWidth={2} aria-hidden="true" />
+        <Icon className="h-7 w-7 shrink-0" strokeWidth={2.5} aria-hidden="true" />
       ) : null}
       <span className="safe-wrap">{children}</span>
     </>
@@ -89,7 +89,7 @@ export default function BigButton({
         {content}
       </button>
       {disabled && disabledReason ? (
-        <p className="mt-2 text-center text-[1rem] leading-[1.5rem] text-ink-muted">
+        <p className="mt-2 text-center text-[1rem] leading-[1.625rem] text-ink-muted">
           {disabledReason}
         </p>
       ) : null}

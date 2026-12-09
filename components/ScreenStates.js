@@ -1,14 +1,16 @@
 "use client";
 
-import { Loader2, RefreshCw, Phone, Inbox } from "lucide-react";
+import { RefreshCw, Phone } from "lucide-react";
 import { useTranslation } from "@/lib/i18n";
 import BigButton from "./BigButton";
 import StatusCard from "./StatusCard";
+import { DhokraDivider, EmptyCraftIllustration } from "./CraftMotifs";
 
 /**
  * ScreenStates
  * Hard Rule 7 & Doc 01 §8:
- * Reusable loading, empty, error, and low-confidence UI states for every screen.
+ * Skeleton cards for loading, friendly craft illustration for empty,
+ * clear fix-it guidance for error, and low-confidence handoff.
  */
 export default function ScreenStates({
   status = "ready", // ready | loading | empty | error | low_confidence
@@ -22,16 +24,16 @@ export default function ScreenStates({
       <div
         role="status"
         aria-live="polite"
-        className="flex flex-col items-center justify-center gap-4 rounded-card border-2 border-border bg-surface p-8 text-center shadow-card"
+        className="flex flex-col gap-4 rounded-card border-2 border-border bg-surface p-6 shadow-card"
       >
-        <Loader2
-          className="h-10 w-10 animate-spin text-primary"
-          strokeWidth={2}
-          aria-hidden="true"
-        />
-        <p className="text-[1.25rem] leading-[1.875rem] font-semibold text-ink">
+        <p className="text-[1.25rem] leading-[2.0625rem] font-semibold text-ink safe-wrap">
           {t("state_loading")}
         </p>
+        <div aria-hidden="true" className="flex flex-col gap-3">
+          <div className="h-6 w-2/3 rounded-tile bg-primary-light motion-safe:animate-pulse" />
+          <div className="h-16 w-full rounded-tile bg-canvas motion-safe:animate-pulse" />
+          <div className="h-16 w-full rounded-tile bg-canvas motion-safe:animate-pulse" />
+        </div>
       </div>
     );
   }
@@ -39,13 +41,14 @@ export default function ScreenStates({
   if (status === "empty") {
     return (
       <div className="flex flex-col items-center gap-4 rounded-card border-2 border-border bg-surface p-6 text-center shadow-card">
-        <Inbox className="h-10 w-10 text-ink-muted" strokeWidth={2} aria-hidden="true" />
-        <h2 className="text-[1.5rem] leading-[2rem] font-semibold text-ink safe-wrap">
+        <EmptyCraftIllustration className="h-24 w-32" />
+        <h2 className="font-heading text-[1.5rem] leading-[2.4375rem] font-semibold text-ink safe-wrap">
           {t("state_empty_title")}
         </h2>
-        <p className="text-[1.25rem] leading-[1.875rem] text-ink-muted safe-wrap">
+        <p className="text-[1.25rem] leading-[2.0625rem] text-ink-muted safe-wrap">
           {t("state_empty_body")}
         </p>
+        <DhokraDivider className="w-full" />
         {onRetry ? (
           <BigButton variant="secondary" icon={RefreshCw} onClick={onRetry}>
             {t("btn_retry")}

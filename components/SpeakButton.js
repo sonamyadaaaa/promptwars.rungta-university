@@ -8,7 +8,8 @@ import { speakText, stopSpeaking, unlockSpeechAudio } from "@/lib/speech";
 /**
  * SpeakButton
  * Doc 01 §7, R-ACC-02, FR-014, FR-017:
- * >=56px touch target, accessible label, visual + browser speech synthesis on user tap.
+ * >=56px touch target, accessible label, visual + browser speech synthesis on user tap,
+ * steady Haldi ring glow while playing.
  */
 export default function SpeakButton({
   label,
@@ -52,7 +53,7 @@ export default function SpeakButton({
 
   const sizeClass =
     size === "sm"
-      ? "min-h-[3.5rem] min-w-[3.5rem] px-3 py-2"
+      ? "min-h-[3.5rem] min-w-[3.5rem] px-3.5 py-2"
       : "min-h-[3.5rem] min-w-[3.5rem] px-4 py-2";
 
   const ariaLabel = label ? `${t("btn_listen")}: ${label}` : t("btn_listen");
@@ -66,16 +67,16 @@ export default function SpeakButton({
       title={isPlaying ? t("btn_listening_visual") : t("btn_listen")}
       className={`sahayak-pressable inline-flex items-center justify-center gap-2 rounded-pill border-2 font-semibold transition-colors ${sizeClass} ${
         isPlaying
-          ? "border-primary bg-primary text-white"
+          ? "border-accent bg-primary text-white ring-2 ring-accent"
           : "border-primary bg-primary-light text-primary-dark hover:bg-primary hover:text-white"
       } ${className}`}
     >
       {isLoading ? (
-        <Loader2 className="h-6 w-6 shrink-0 animate-spin" aria-hidden="true" />
+        <Loader2 className="h-6 w-6 shrink-0 animate-spin" strokeWidth={2.5} aria-hidden="true" />
       ) : isPlaying ? (
-        <Pause className="h-6 w-6 shrink-0" aria-hidden="true" />
+        <Pause className="h-6 w-6 shrink-0" strokeWidth={2.5} aria-hidden="true" />
       ) : (
-        <Volume2 className="h-6 w-6 shrink-0" aria-hidden="true" />
+        <Volume2 className="h-6 w-6 shrink-0" strokeWidth={2.5} aria-hidden="true" />
       )}
       <span className="text-[1.125rem] leading-tight">
         {isPlaying ? t("btn_listening_visual") : t("btn_listen")}

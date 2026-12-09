@@ -45,15 +45,21 @@ function contrastRatio(hex1, hex2) {
   return (lighter + 0.05) / (darker + 0.05);
 }
 
-function parseCssTokens() {
+function parseCssBlockTokens(blockName) {
   const css = fs.readFileSync(
     path.resolve(process.cwd(), "app/globals.css"),
     "utf8"
   );
+  const blockRegex =
+    blockName === "high"
+      ? /html\[data-contrast="high"\]\s*\{([\s\S]*?)\}/
+      : /:root\s*\{([\s\S]*?)\}/;
+  const match = css.match(blockRegex);
+  const body = match ? match[1] : css;
   const tokens = {};
   const regex = /(--color-[a-z-]+)\s*:\s*(#[0-9a-fA-F]{6})\s*;/g;
   let m;
-  while ((m = regex.exec(css)) !== null) {
+  while ((m = regex.exec(body)) !== null) {
     tokens[m[1]] = m[2];
   }
   return tokens;
@@ -68,25 +74,32 @@ describe("T4.2 Accessibility & WCAG 2.1 AA Audit (Doc 01 §10 & §17)", () => {
     );
   });
 
-  it("all CSS colour token pairs meet WCAG AA 4.5:1 text contrast", () => {
-    const tokens = parseCssTokens();
-    const pairs = [
-      [tokens["--color-text"], tokens["--color-surface"]],
-      [tokens["--color-text"], tokens["--color-bg"]],
-      [tokens["--color-text-muted"], tokens["--color-surface"]],
-      [tokens["--color-text-muted"], tokens["--color-bg"]],
-      ["#ffffff", tokens["--color-primary"]],
-      ["#ffffff", tokens["--color-primary-dark"]],
-      ["#ffffff", tokens["--color-success"]],
-      ["#ffffff", tokens["--color-warning"]],
-      ["#ffffff", tokens["--color-danger"]],
-      [tokens["--color-success"], tokens["--color-success-bg"]],
-      [tokens["--color-warning"], tokens["--color-warning-bg"]],
-      [tokens["--color-danger"], tokens["--color-danger-bg"]],
-    ];
+  it("all CSS colour token pairs in default & high-contrast modes meet WCAG AA (4.5:1) and body targets 7:1 AAA", () => {
+    for (const mode of ["root", "high"]) {
+      const tokens = parseCssBlockTokens(mode);
+      const bodyPairs = [
+        [tokens["--color-text"], tokens["--color-surface"]],
+        [tokens["--color-text"], tokens["--color-bg"]],
+        [tokens["--color-text-muted"], tokens["--color-surface"]],
+        [tokens["--color-text-muted"], tokens["--color-bg"]],
+      ];
+      for (const [fg, bg] of bodyPairs) {
+        expect(contrastRatio(fg, bg)).toBeGreaterThanOrEqual(7.0);
+      }
 
-    for (const [fg, bg] of pairs) {
-      expect(contrastRatio(fg, bg)).toBeGreaterThanOrEqual(4.5);
+      const pairs = [
+        ["#ffffff", tokens["--color-primary"]],
+        ["#ffffff", tokens["--color-primary-dark"]],
+        ["#ffffff", tokens["--color-success"]],
+        ["#ffffff", tokens["--color-warning"]],
+        ["#ffffff", tokens["--color-danger"]],
+        [tokens["--color-success"], tokens["--color-success-bg"]],
+        [tokens["--color-warning"], tokens["--color-warning-bg"]],
+        [tokens["--color-danger"], tokens["--color-danger-bg"]],
+      ];
+      for (const [fg, bg] of pairs) {
+        expect(contrastRatio(fg, bg)).toBeGreaterThanOrEqual(4.5);
+      }
     }
   });
 

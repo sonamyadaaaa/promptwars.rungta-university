@@ -208,6 +208,8 @@ describe("T4.4 Security Hardening: Headers, Auth, Upload Abuse, Injection & Bund
     const secretNames = [
       "SUPABASE_SERVICE_ROLE_KEY",
       "ANTHROPIC_API_KEY",
+      "GEMINI_API_KEY",
+      "GOOGLE_API_KEY",
       "ADMIN_ALLOWED_EMAILS",
     ];
 

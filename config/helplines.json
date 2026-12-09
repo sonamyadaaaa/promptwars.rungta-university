@@ -1,6 +1,6 @@
 {
   "last_verified_at": "2026-12-09",
-  "note": "FR-082, Doc 01 S16: Verified national helpline numbers for one-tap tel: links.",
+  "note": "FR-082, Doc 01 S16: Verified national and Chhattisgarh official helpline numbers for one-tap tel: links.",
   "helplines": [
     {
       "id": "cyber_fraud",
@@ -28,6 +28,87 @@
       "descKey": "help_line_14555_desc",
       "category": "health",
       "source_url": "https://pmjay.gov.in/"
+    },
+    {
+      "id": "elderline",
+      "number": "14567",
+      "tel": "tel:14567",
+      "titleKey": "help_line_14567_title",
+      "descKey": "help_line_14567_desc",
+      "category": "senior",
+      "source_url": "https://nisd.gov.in/"
+    },
+    {
+      "id": "women_helpline",
+      "number": "181",
+      "tel": "tel:181",
+      "titleKey": "help_line_181_title",
+      "descKey": "help_line_181_desc",
+      "category": "women",
+      "source_url": "https://wcd.nic.in/"
+    },
+    {
+      "id": "nsap_pension",
+      "number": "1800-111-555",
+      "tel": "tel:1800111555",
+      "titleKey": "help_line_nsap_title",
+      "descKey": "help_line_nsap_desc",
+      "category": "pension",
+      "source_url": "https://nsap.nic.in/"
+    },
+    {
+      "id": "ration_food",
+      "number": "1967",
+      "tel": "tel:1967",
+      "titleKey": "help_line_1967_title",
+      "descKey": "help_line_1967_desc",
+      "category": "ration",
+      "source_url": "https://khadya.cg.nic.in/"
+    },
+    {
+      "id": "pm_kisan",
+      "number": "155261",
+      "tel": "tel:155261",
+      "titleKey": "help_line_155261_title",
+      "descKey": "help_line_155261_desc",
+      "category": "agriculture",
+      "source_url": "https://pmkisan.gov.in/"
+    },
+    {
+      "id": "kisan_call_centre",
+      "number": "1800-180-1551",
+      "tel": "tel:18001801551",
+      "titleKey": "help_line_kcc_title",
+      "descKey": "help_line_kcc_desc",
+      "category": "agriculture",
+      "source_url": "https://kisansuvidha.gov.in/"
+    },
+    {
+      "id": "jansuraksha",
+      "number": "1800-180-1111",
+      "tel": "tel:18001801111",
+      "titleKey": "help_line_jansuraksha_title",
+      "descKey": "help_line_jansuraksha_desc",
+      "category": "insurance",
+      "source_url": "https://jansuraksha.gov.in/"
+    },
+    {
+      "id": "aadhaar_uidai",
+      "number": "1947",
+      "tel": "tel:1947",
+      "titleKey": "help_line_1947_title",
+      "descKey": "help_line_1947_desc",
+      "category": "identity",
+      "source_url": "https://uidai.gov.in/"
+    },
+    {
+      "id": "cg_pmayg_housing",
+      "number": "1800-233-1290",
+      "tel": "tel:18002331290",
+      "titleKey": "help_line_pmayg_title",
+      "descKey": "help_line_pmayg_desc",
+      "category": "housing",
+      "source_url": "https://grih.cgstate.gov.in/"
     }
   ],
   "csc_locator": {

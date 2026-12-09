@@ -50,7 +50,7 @@ export default function OfflinePage() {
           <section aria-labelledby="offline-helplines" className="flex flex-col gap-3">
             <h2
               id="offline-helplines"
-              className="text-[1.5rem] leading-[2rem] font-bold text-ink safe-wrap"
+              className="font-heading text-[1.5rem] leading-[2.4375rem] font-bold text-ink safe-wrap"
             >
               {t("s16_helplines_heading")}
             </h2>
@@ -70,19 +70,19 @@ export default function OfflinePage() {
           <section aria-labelledby="offline-saved-heading" className="flex flex-col gap-3">
             <h2
               id="offline-saved-heading"
-              className="text-[1.5rem] leading-[2rem] font-bold text-ink safe-wrap"
+              className="font-heading text-[1.5rem] leading-[2.4375rem] font-bold text-ink safe-wrap"
             >
               {t("s19_saved_heading")}
             </h2>
             {MOCK_SAVED_OFFLINE_ITEMS.map((item) => (
               <article
                 key={item.id}
-                className="flex flex-wrap items-start justify-between gap-3 rounded-card border-2 border-border bg-surface p-4 shadow-card"
+                className="flex flex-wrap items-start justify-between gap-3 rounded-tile border-2 border-border bg-surface p-4"
               >
                 <div className="flex min-w-0 flex-1 items-start gap-3">
                   <FileCheck2
                     className="mt-1 h-7 w-7 shrink-0 text-primary-dark"
-                    strokeWidth={2}
+                    strokeWidth={2.5}
                     aria-hidden="true"
                   />
                   <div className="min-w-0">

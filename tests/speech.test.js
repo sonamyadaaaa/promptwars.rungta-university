@@ -62,6 +62,15 @@ describe("Speech Wrapper lib/speech.js (FR-010 to FR-017)", () => {
       isChhattisgarhiFallback: true,
       fallbackNoticeKey: "s05_cg_voice_notice",
     });
+    expect(getRecognitionLang("ta").recognitionLang).toBe("ta-IN");
+    expect(getRecognitionLang("kn").recognitionLang).toBe("kn-IN");
+    expect(getRecognitionLang("bn").recognitionLang).toBe("bn-IN");
+    expect(getRecognitionLang("mr").recognitionLang).toBe("mr-IN");
+    expect(getRecognitionLang("te").recognitionLang).toBe("te-IN");
+    expect(getRecognitionLang("gu").recognitionLang).toBe("gu-IN");
+    expect(getRecognitionLang("ml").recognitionLang).toBe("ml-IN");
+    expect(getRecognitionLang("or").recognitionLang).toBe("or-IN");
+    expect(getRecognitionLang("pa").recognitionLang).toBe("pa-IN");
   });
 
   it("reports unsupported cleanly when SpeechRecognition is missing (FR-016)", async () => {

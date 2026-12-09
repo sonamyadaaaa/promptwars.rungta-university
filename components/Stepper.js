@@ -5,7 +5,7 @@ import { Minus, Plus } from "lucide-react";
 /**
  * Stepper (Number stepper)
  * Doc 01 §7 & S09, VAL-01:
- * - Minus and Plus buttons >= 64px (4rem), value 32px (2rem).
+ * - Minus and Plus buttons >= 64px (4rem), 2.5px-stroke icons, crisp font-heading value (32px).
  */
 export default function Stepper({
   value,
@@ -40,15 +40,15 @@ export default function Stepper({
         <Minus className="h-8 w-8" strokeWidth={2.5} aria-hidden="true" />
       </button>
 
-      <div className="flex min-w-[6rem] flex-col items-center justify-center rounded-card border-2 border-border bg-canvas px-4 py-2 text-center">
+      <div className="flex min-w-[6.5rem] flex-col items-center justify-center rounded-card border-2 border-border-strong bg-canvas px-4 py-2 text-center">
         <span
           aria-live="polite"
-          className="text-[2rem] leading-[2.5rem] font-bold text-ink"
+          className="font-heading text-[2rem] leading-[2.75rem] font-bold text-ink"
         >
           {typeof value === "number" ? value : "—"}
         </span>
         {unitLabel ? (
-          <span className="text-[1rem] text-ink-muted">{unitLabel}</span>
+          <span className="text-[1rem] leading-[1.625rem] text-ink-muted">{unitLabel}</span>
         ) : null}
       </div>
 

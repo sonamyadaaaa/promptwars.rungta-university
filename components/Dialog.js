@@ -7,7 +7,7 @@ import { useTranslation } from "@/lib/i18n";
 /**
  * Dialog
  * Doc 01 §3.4 & §7:
- * 40% black overlay, shadow-modal, title, body/children, visible close button, focus trap.
+ * 45% dark overlay, shadow-modal, heading, body/children, visible 56px close button, focus trap.
  */
 export default function Dialog({
   open,
@@ -73,7 +73,7 @@ export default function Dialog({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end justify-center bg-black/40 p-3 sm:items-center sm:p-4"
+      className="fixed inset-0 z-50 flex items-end justify-center bg-black/45 p-3 sm:items-center sm:p-4"
       onClick={onClose}
     >
       <div
@@ -82,12 +82,12 @@ export default function Dialog({
         aria-modal="true"
         aria-labelledby={titleId}
         onClick={(e) => e.stopPropagation()}
-        className="max-h-[90vh] w-full max-w-[680px] overflow-y-auto rounded-card border-2 border-border bg-surface p-5 shadow-modal"
+        className="max-h-[90vh] w-full max-w-[680px] overflow-y-auto rounded-card border-2 border-border-strong bg-surface p-5 shadow-modal"
       >
         <div className="flex items-start justify-between gap-3">
           <h2
             id={titleId}
-            className="text-[1.5rem] leading-[2rem] font-bold text-ink safe-wrap"
+            className="font-heading text-[1.5rem] leading-[2.4375rem] font-bold text-ink safe-wrap"
           >
             {title}
           </h2>
@@ -95,15 +95,15 @@ export default function Dialog({
             type="button"
             onClick={onClose}
             aria-label={t("btn_close")}
-            className="sahayak-pressable inline-flex min-h-[3.5rem] min-w-[3.5rem] shrink-0 items-center justify-center gap-1 rounded-button border-2 border-border bg-surface px-3 text-[1.125rem] font-semibold text-ink hover:bg-canvas"
+            className="sahayak-pressable inline-flex min-h-[3.5rem] min-w-[3.5rem] shrink-0 items-center justify-center gap-1 rounded-button border-2 border-border-strong bg-surface px-3 text-[1.125rem] font-semibold text-ink hover:bg-canvas"
           >
-            <X className="h-6 w-6 shrink-0" strokeWidth={2} aria-hidden="true" />
-            <span className="sr-only sm:not-sr-only">{t("btn_close")}</span>
+            <X className="h-6 w-6 shrink-0" strokeWidth={2.5} aria-hidden="true" />
+            <span>{t("btn_close")}</span>
           </button>
         </div>
 
         {description ? (
-          <p className="mt-3 text-[1.25rem] leading-[1.875rem] text-ink-muted safe-wrap">
+          <p className="mt-2 text-[1.25rem] leading-[2.0625rem] text-ink-muted safe-wrap">
             {description}
           </p>
         ) : null}

@@ -2,46 +2,50 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Doc 01 Section 3: Design System CSS Variables & Accessibility Rules (R-ACC-01..05) */
+/* Sahayak AI — Chhattisgarh Rice-Bowl Design Tokens & Accessibility Rules (Doc 01 §3, R-ACC-01..05) */
 :root {
-  /* Typography font variables (Doc 01 §3.2: Noto Sans Devanagari + Inter + system fallback) */
-  --font-devanagari: "Noto Sans Devanagari";
-  --font-inter: "Inter";
+  /* Self-hosted Devanagari + Latin font variables */
+  --font-display: "Eczar";
+  --font-body: "Noto Sans Devanagari";
 
-  /* Colour tokens (Doc 01 §3.1) */
-  --color-primary: #145da0;
-  --color-primary-dark: #0d3f70;
-  --color-primary-light: #e9f4ff;
-  --color-success: #126e4a;
-  --color-success-bg: #e4f5ec;
-  --color-warning: #8a5100;
-  --color-warning-bg: #fff4d6;
-  --color-danger: #b3261e;
-  --color-danger-bg: #fde8e6;
-  --color-text: #1a1a1a;
-  --color-text-muted: #4a4f55;
-  --color-bg: #f3f5f7;
-  --color-surface: #ffffff;
-  --color-border: #c9d1d9;
-  --color-focus: #ffb000;
+  /* 6 Core Chhattisgarh Colours (all body text >= 7:1 WCAG AAA, status >= 4.5:1) */
+  --color-primary: #185634;       /* Dhan Paddy Green */
+  --color-primary-dark: #103d24;  /* Deep Paddy Canopy */
+  --color-primary-light: #eaf3ec; /* Sunlit Paddy Mist */
+  --color-accent: #f2a900;        /* Haldi Marigold */
 
-  /* Typography tokens (Doc 01 §3.2) - rem-based for 200% scaling */
-  --text-display: 2rem;
-  --leading-display: 2.5rem;
-  --text-h1: 1.75rem;
-  --leading-h1: 2.25rem;
-  --text-h2: 1.5rem;
-  --leading-h2: 2rem;
-  --text-body: 1.25rem;
-  --leading-body: 1.875rem;
-  --text-body-lg: 1.375rem;
-  --leading-body-lg: 2rem;
-  --text-btn: 1.375rem;
-  --leading-btn: 1.75rem;
-  --text-caption: 1rem;
-  --leading-caption: 1.5rem;
+  --color-success: #185634;       /* Paddy Safe Green */
+  --color-success-bg: #eaf3ec;
+  --color-warning: #754300;       /* Deep Turmeric Text (7.42:1 on #fff3d1) */
+  --color-warning-bg: #fff3d1;    /* Warm Haldi Wash */
+  --color-danger: #a81e18;        /* Sindoor Crimson */
+  --color-danger-bg: #fdeceb;     /* Soft Sindoor Tint */
 
-  /* Spacing, radius, elevation tokens (Doc 01 §3.3 & §3.4) */
+  --color-text: #141d17;          /* Dhokra Charcoal Ink (15.97:1 on #f9f6ee, 17.24:1 on #ffffff) */
+  --color-text-muted: #3b473e;    /* Kansa Muted Stone (9.02:1 on #f9f6ee, 9.74:1 on #ffffff) */
+  --color-bg: #f9f6ee;            /* Unbleached Rice Paper */
+  --color-surface: #ffffff;       /* Fresh Milk-White Card Surface */
+  --color-border: #c9cebf;        /* Warm Straw Border */
+  --color-border-strong: #5b665d; /* Crisp Control Border */
+  --color-focus: #f2a900;         /* High-Contrast Haldi Focus Halo */
+
+  /* Typography tokens (px scale via rem for 200% zoom, line-height >= 1.6 for Hindi) */
+  --text-display: 2rem;           /* 32px */
+  --leading-display: 3rem;        /* 48px (1.5x / 1.6x) */
+  --text-h1: 1.75rem;             /* 28px */
+  --leading-h1: 2.8125rem;        /* 45px (1.61x) */
+  --text-h2: 1.5rem;              /* 24px */
+  --leading-h2: 2.4375rem;        /* 39px (1.625x) */
+  --text-body: 1.25rem;           /* 20px minimum */
+  --leading-body: 2.0625rem;      /* 33px (1.65x) */
+  --text-body-lg: 1.375rem;       /* 22px */
+  --leading-body-lg: 2.1875rem;   /* 35px (1.59x) */
+  --text-btn: 1.375rem;           /* 22px */
+  --leading-btn: 2.1875rem;       /* 35px */
+  --text-caption: 1rem;           /* 16px fine-print disclaimer */
+  --leading-caption: 1.625rem;    /* 26px (1.625x) */
+
+  /* Spacing & Shape Hierarchy */
   --space-1: 0.25rem;
   --space-2: 0.5rem;
   --space-3: 0.75rem;
@@ -49,15 +53,41 @@
   --space-6: 1.5rem;
   --space-8: 2rem;
   --space-12: 3rem;
-  --radius-card: 12px;
+  --radius-tile: 12px;
+  --radius-card: 14px;
   --radius-button: 16px;
   --radius-pill: 999px;
-  --shadow-card: 0 2px 6px rgba(0, 0, 0, 0.08);
-  --shadow-modal: 0 8px 24px rgba(0, 0, 0, 0.2);
+
+  /* Differentiated Elevation Hierarchy */
+  --shadow-card: 0 2px 8px rgba(20, 29, 23, 0.06);
+  --shadow-hero: 0 8px 20px rgba(24, 86, 52, 0.22);
+  --shadow-modal: 0 12px 30px rgba(20, 29, 23, 0.22);
 
   /* Touch & button minimums (R-ACC-01) */
-  --height-primary-btn: 4.5rem; /* 72px at 100% scale */
-  --height-touch-min: 3.5rem;   /* 56px at 100% scale */
+  --height-primary-btn: 4.5rem;   /* 72px */
+  --height-touch-min: 3.5rem;     /* 56px */
+}
+
+/* High-Contrast Mode Toggle ([data-contrast="high"]) */
+html[data-contrast="high"] {
+  --color-primary: #0c3b21;
+  --color-primary-dark: #062112;
+  --color-primary-light: #e2efe6;
+  --color-accent: #f2a900;
+  --color-success: #0c3b21;
+  --color-success-bg: #e2efe6;
+  --color-warning: #593200;
+  --color-warning-bg: #ffefc2;
+  --color-danger: #8e1510;
+  --color-danger-bg: #fde2e0;
+  --color-text: #000000;
+  --color-text-muted: #141d17;
+  --color-bg: #ffffff;
+  --color-surface: #ffffff;
+  --color-border: #141d17;
+  --color-border-strong: #000000;
+  --shadow-card: none;
+  --shadow-hero: none;
 }
 
 html {
@@ -70,40 +100,68 @@ body {
   margin: 0;
   background-color: var(--color-bg);
   color: var(--color-text);
-  font-family: var(--font-devanagari), var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family: var(--font-body), "Noto Sans Devanagari", system-ui, -apple-system, "Segoe UI", sans-serif;
   font-size: var(--text-body);
   line-height: var(--leading-body);
   overflow-x: clip;
   -webkit-text-size-adjust: 100%;
 }
 
-/* Visible 4px amber focus ring for keyboard and accessibility (Doc 01 §3.1, §10) */
-:focus-visible {
-  outline: 4px solid var(--color-focus);
-  outline-offset: 2px;
+h1,
+h2,
+.font-heading {
+  font-family: var(--font-display), "Eczar", "Noto Sans Devanagari", Georgia, serif;
 }
 
-/* Interactive elements: tactile press feedback (Doc 01 §3.6) */
+/* Visible 3px high-contrast focus ring paired with Haldi outer glow */
+:focus-visible {
+  outline: 3px solid var(--color-text);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--color-focus);
+}
+
+/* Tactile press feedback in answer to user action */
 .sahayak-pressable {
-  transition: transform 80ms ease, background-color 150ms ease;
+  transition: transform 90ms ease, background-color 150ms ease, border-color 150ms ease;
 }
 
 .sahayak-pressable:active:not(:disabled) {
-  transform: scale(0.97);
+  transform: translateY(2px) scale(0.985);
 }
 
-/* Soft mic listening pulse */
-@keyframes sahayakPulse {
+/* One orchestrated entrance on Welcome screen only */
+@keyframes sahayakWelcomeEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sahayak-welcome-enter {
+  animation: sahayakWelcomeEnter 360ms ease-out both;
+}
+
+/* Tactile Mic listening pulse (Haldi Marigold ring) */
+@keyframes sahayakMicRing {
   0%, 100% {
-    box-shadow: 0 0 0 0 rgba(20, 93, 160, 0.35);
+    box-shadow: 0 0 0 6px rgba(242, 169, 0, 0.38), var(--shadow-hero);
   }
   50% {
-    box-shadow: 0 0 0 14px rgba(20, 93, 160, 0);
+    box-shadow: 0 0 0 18px rgba(242, 169, 0, 0.04), var(--shadow-hero);
   }
 }
 
 .sahayak-mic-pulse {
-  animation: sahayakPulse 1.6s ease-in-out infinite;
+  animation: sahayakMicRing 1.7s ease-in-out infinite;
+}
+
+/* Steady glowing marigold ring while voice playback is active */
+.sahayak-mic-speaking {
+  box-shadow: 0 0 0 8px rgba(242, 169, 0, 0.55), var(--shadow-hero);
 }
 
 /* Respect prefers-reduced-motion (Doc 01 §3.6, NFR-ACC-06) */
@@ -114,9 +172,12 @@ body {
   .sahayak-pressable:active:not(:disabled) {
     transform: none;
   }
+  .sahayak-welcome-enter {
+    animation: none;
+  }
   .sahayak-mic-pulse {
     animation: none;
-    box-shadow: 0 0 0 6px var(--color-primary-light);
+    box-shadow: 0 0 0 8px rgba(242, 169, 0, 0.55);
   }
 }
 
@@ -138,7 +199,7 @@ body {
     background: #ffffff !important;
     color: #000000 !important;
     font-size: 14pt !important;
-    line-height: 1.45 !important;
+    line-height: 1.5 !important;
   }
 
   .no-print {
@@ -148,7 +209,7 @@ body {
   .print-sheet {
     background: #ffffff !important;
     color: #000000 !important;
-    border: 1px solid #000000 !important;
+    border: 1.5px solid #000000 !important;
     box-shadow: none !important;
     padding: 0 !important;
     margin: 0 !important;

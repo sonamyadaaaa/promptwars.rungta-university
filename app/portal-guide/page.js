@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import {
   Copy,
   ExternalLink,
-  ArrowRight,
   CheckCircle2,
   ShieldAlert,
 } from "lucide-react";
@@ -89,7 +88,7 @@ export default function PortalGuidePage() {
     >
       <div className="flex flex-col gap-5">
         <section aria-label={t("s13_pick_task")}>
-          <h2 className="mb-3 text-[1.375rem] font-bold text-ink safe-wrap">
+          <h2 className="mb-3 font-heading text-[1.375rem] leading-[2.1875rem] font-bold text-ink safe-wrap">
             {t("s13_pick_task")}
           </h2>
           <div className="grid grid-cols-2 gap-3">
@@ -168,7 +167,7 @@ export default function PortalGuidePage() {
             {stepByStep && activeStepIdx + 1 < steps.length ? (
               <BigButton
                 variant="primary"
-                icon={ArrowRight}
+                icon={CheckCircle2}
                 onClick={() => setActiveStepIdx((prev) => prev + 1)}
               >
                 {t("s13_next_step_btn")}

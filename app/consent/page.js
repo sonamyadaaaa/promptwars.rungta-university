@@ -84,14 +84,14 @@ export default function ConsentPage() {
                   className="flex flex-col gap-3 rounded-card border-2 border-border bg-surface p-4 shadow-card sm:flex-row sm:items-center sm:justify-between"
                 >
                   <div className="flex min-w-0 items-start gap-3">
-                    <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-card bg-success-bg text-success">
-                      <Icon className="h-7 w-7" strokeWidth={2} aria-hidden="true" />
+                    <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-tile border border-primary/25 bg-success-bg text-success">
+                      <Icon className="h-7 w-7" strokeWidth={2.5} aria-hidden="true" />
                     </span>
                     <div className="min-w-0">
-                      <h2 className="text-[1.375rem] leading-[1.875rem] font-semibold text-ink safe-wrap">
+                      <h2 className="font-heading text-[1.375rem] leading-[2.1875rem] font-semibold text-ink safe-wrap">
                         {item.title}
                       </h2>
-                      <p className="mt-1 text-[1.125rem] leading-[1.625rem] text-ink-muted safe-wrap">
+                      <p className="mt-1 text-[1.125rem] leading-[1.875rem] text-ink-muted safe-wrap">
                         {item.desc}
                       </p>
                     </div>

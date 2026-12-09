@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
 import {
   ArrowLeft,
-  ArrowRight,
   CheckCircle2,
   Edit3,
   FileText,
@@ -172,7 +171,7 @@ export default function FormHelpPage() {
                   onClick={() => jumpToField(idx)}
                   className="sahayak-pressable inline-flex min-h-[3.5rem] items-center gap-1.5 rounded-button border-2 border-primary bg-surface px-4 py-2 text-[1.125rem] font-semibold text-primary-dark hover:bg-primary-light"
                 >
-                  <Edit3 className="h-5 w-5 shrink-0" aria-hidden="true" />
+                  <Edit3 className="h-5 w-5 shrink-0" strokeWidth={2.5} aria-hidden="true" />
                   <span>{t("s11_edit_btn")}</span>
                 </button>
               </li>
@@ -213,7 +212,7 @@ export default function FormHelpPage() {
             <div className="flex flex-wrap items-start justify-between gap-3">
               <label
                 htmlFor={`form-field-${currentField.name}`}
-                className="flex-1 text-[1.5rem] leading-[2rem] font-bold text-ink safe-wrap"
+                className="flex-1 font-heading text-[1.5rem] leading-[2.4375rem] font-bold text-ink safe-wrap"
               >
                 {t(currentField.labelKey)}
               </label>
@@ -242,7 +241,7 @@ export default function FormHelpPage() {
                 if (fieldErrorKey) setFieldErrorKey(null);
               }}
               placeholder={currentField.placeholder || ""}
-              className="min-h-[4rem] w-full rounded-card border-2 border-border bg-canvas px-4 py-2 text-[1.375rem] text-ink"
+              className="min-h-[4rem] w-full rounded-tile border-2 border-border-strong bg-surface px-4 py-2 text-[1.375rem] text-ink"
             />
 
             {fieldErrorKey ? (
@@ -277,7 +276,7 @@ export default function FormHelpPage() {
               </div>
             ) : null}
 
-            <BigButton type="submit" variant="primary" icon={ArrowRight}>
+            <BigButton type="submit" variant="primary" icon={CheckCircle2}>
               {t("s09_next_btn")}
             </BigButton>
           </section>
